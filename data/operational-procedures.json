@@ -1,12 +1,12 @@
 [
   {
     "id": "operational-procedures-001",
-    "q": "Secondo l'ICAO, rientra nella categoria di turbolenza di scia LIGHT (L) un aereo con massa massima al decollo:",
+    "q": "Secondo l'ICAO, qual è il limite di massa massima al decollo per la categoria di turbolenza di scia LIGHT (L)?",
     "o": [
-      "Inferiore a 5700 kg",
-      "Inferiore a 2000 kg",
-      "Pari o inferiore a 7000 kg",
-      "Fino a 15.000 kg"
+      "5700 kg o meno",
+      "2000 kg o meno",
+      "7000 kg o meno",
+      "15.000 kg o meno"
     ],
     "a": 2,
     "e": "L = fino a 7000 kg, M = tra 7000 e 136.000 kg, H = 136.000 kg o più."
@@ -181,7 +181,7 @@
   },
   {
     "id": "operational-procedures-016",
-    "q": "Per un volo VFR diurno con aeroplano (Part-NCO), la riserva minima di carburante oltre a quella per arrivare a destinazione è:",
+    "q": "Per un volo VFR diurno con aeroplano (Part-NCO) da un aeroporto a un altro, la riserva finale minima di carburante oltre a quella per arrivare a destinazione è:",
     "o": [
       "10 minuti",
       "45 minuti",
@@ -205,7 +205,7 @@
   },
   {
     "id": "operational-procedures-018",
-    "q": "Un aereo consuma 30 litri/ora. Il volo VFR diurno dura 1 ora e 30 minuti. Senza contare rullaggio e imprevisti, quanto carburante serve almeno, compresa la riserva minima?",
+    "q": "Un aereo consuma 30 litri/ora. Il volo VFR diurno verso un altro aeroporto dura 1 ora e 30 minuti. Senza contare rullaggio e imprevisti, quanto carburante serve almeno, compresa la riserva finale minima?",
     "o": [
       "60 litri",
       "45 litri",

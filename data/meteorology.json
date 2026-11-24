@@ -1,0 +1,542 @@
+[
+  {
+    "id": "meteorology-001",
+    "q": "Nell'atmosfera standard ICAO (ISA), la temperatura al livello del mare è:",
+    "o": [
+      "12 °C",
+      "0 °C",
+      "15 °C",
+      "20 °C"
+    ],
+    "a": 2,
+    "e": "L'ISA parte da 15 °C e 1013,25 hPa al livello medio del mare."
+  },
+  {
+    "id": "meteorology-002",
+    "q": "Nell'ISA, fino alla tropopausa la temperatura diminuisce di circa:",
+    "o": [
+      "3 °C ogni 1000 ft",
+      "0,5 °C ogni 1000 ft",
+      "1 °C ogni 1000 ft",
+      "2 °C ogni 1000 ft (6,5 °C per km)"
+    ],
+    "a": 3,
+    "e": "Il gradiente standard è 6,5 °C/km, circa 2 °C ogni 1000 ft."
+  },
+  {
+    "id": "meteorology-003",
+    "q": "Nell'ISA, la tropopausa si trova a:",
+    "o": [
+      "20 km (circa 65.000 ft), con una temperatura di -56,5 °C",
+      "11 km (circa 36.000 ft), con una temperatura di -56,5 °C",
+      "8 km (circa 26.000 ft), con una temperatura di -40 °C",
+      "16 km (circa 52.000 ft), con una temperatura di -70 °C"
+    ],
+    "a": 1,
+    "e": "Nell'ISA la temperatura cala fino a 11 km, dove vale -56,5 °C, e poi resta costante."
+  },
+  {
+    "id": "meteorology-004",
+    "q": "Vicino al livello del mare, la pressione diminuisce con la quota di circa:",
+    "o": [
+      "1 hPa ogni 27-30 ft",
+      "1 hPa ogni 8 ft",
+      "1 hPa ogni 100 ft",
+      "1 hPa ogni 300 ft"
+    ],
+    "a": 0,
+    "e": "Nei bassi strati 1 hPa vale circa 27-30 ft; è il valore usato per le correzioni QNH/QFE."
+  },
+  {
+    "id": "meteorology-005",
+    "q": "Quali condizioni portano a un'alta quota-densità e quindi a prestazioni peggiori in decollo?",
+    "o": [
+      "Aeroporto basso, temperatura alta e pressione alta",
+      "Aeroporto alto, temperatura alta e aria umida",
+      "Aeroporto alto, temperatura bassa e aria secca",
+      "Aeroporto basso, temperatura bassa e aria secca"
+    ],
+    "a": 1,
+    "e": "Quota, caldo e umidità rendono l'aria meno densa: motore, elica e ala rendono meno."
+  },
+  {
+    "id": "meteorology-006",
+    "q": "La quota della tropopausa:",
+    "o": [
+      "È uguale a tutte le latitudini",
+      "È più alta d'inverno che d'estate",
+      "È più alta all'equatore e più bassa ai poli",
+      "È più alta ai poli e più bassa all'equatore"
+    ],
+    "a": 2,
+    "e": "All'equatore la tropopausa arriva a 16-18 km, ai poli è intorno a 8 km."
+  },
+  {
+    "id": "meteorology-007",
+    "q": "Uno strato di inversione termica è:",
+    "o": [
+      "Molto stabile e tende a bloccare i moti verticali",
+      "Condizionalmente instabile",
+      "Molto instabile e favorisce lo sviluppo di cumulonembi e temporali",
+      "Neutro, senza effetti sui moti verticali"
+    ],
+    "a": 0,
+    "e": "Sotto un'inversione si accumulano foschia, smog e nebbia, perché l'aria non sale."
+  },
+  {
+    "id": "meteorology-008",
+    "q": "Il gradiente adiabatico saturo è minore di quello secco perché:",
+    "o": [
+      "L'aria satura è più pesante e quindi si comprime di più salendo di quota",
+      "L'aria satura contiene meno ossigeno",
+      "La pressione dell'aria satura è più alta",
+      "Con la condensazione si libera calore latente"
+    ],
+    "a": 3,
+    "e": "Il calore liberato dal vapore che condensa compensa in parte il raffreddamento della salita."
+  },
+  {
+    "id": "meteorology-009",
+    "q": "L'atmosfera è assolutamente stabile quando il gradiente termico ambientale è:",
+    "o": [
+      "Uguale al gradiente adiabatico secco",
+      "Maggiore del gradiente adiabatico secco",
+      "Compreso tra il gradiente saturo e quello secco",
+      "Minore del gradiente adiabatico saturo"
+    ],
+    "a": 3,
+    "e": "Se l'ambiente si raffredda meno di qualsiasi particella che sale, la particella torna sempre giù."
+  },
+  {
+    "id": "meteorology-010",
+    "q": "Il punto di rugiada è:",
+    "o": [
+      "La temperatura a cui l'acqua congela in nube",
+      "La temperatura minima registrata durante la notte",
+      "La temperatura a cui l'aria deve raffreddarsi, a pressione costante, per diventare satura",
+      "La differenza tra la temperatura dell'aria e la sua umidità relativa, misurata in gradi centigradi"
+    ],
+    "a": 2,
+    "e": "Quando la temperatura scende al punto di rugiada l'umidità relativa arriva al 100% e si forma condensa."
+  },
+  {
+    "id": "meteorology-011",
+    "q": "Se una massa d'aria si raffredda senza che cambi il suo contenuto di vapore, l'umidità relativa:",
+    "o": [
+      "Diminuisce",
+      "Aumenta",
+      "Si annulla",
+      "Resta uguale"
+    ],
+    "a": 1,
+    "e": "L'aria fredda può contenere meno vapore, quindi a parità di vapore l'umidità relativa sale."
+  },
+  {
+    "id": "meteorology-012",
+    "q": "Al suolo la temperatura è 22 °C e il punto di rugiada 14 °C. La base dei cumuli sarà approssimativamente intorno a:",
+    "o": [
+      "3200 ft",
+      "800 ft",
+      "1600 ft",
+      "8000 ft"
+    ],
+    "a": 0,
+    "e": "Regola pratica: (temperatura - punto di rugiada) × 400 ft, cioè 8 × 400 = 3200 ft."
+  },
+  {
+    "id": "meteorology-013",
+    "q": "Quale nube produce tipicamente il fenomeno dell'alone attorno al sole o alla luna?",
+    "o": [
+      "Cumulo",
+      "Altostrato",
+      "Nembostrato",
+      "Cirrostrato"
+    ],
+    "a": 3,
+    "e": "Il cirrostrato è fatto di cristalli di ghiaccio che rifrangono la luce creando l'alone."
+  },
+  {
+    "id": "meteorology-014",
+    "q": "Il nembostrato è associato tipicamente a:",
+    "o": [
+      "Pioviggine leggera solo di notte",
+      "Rovesci brevi e intensi, spesso con grandine e forti raffiche",
+      "Pioggia o neve continua, base bassa e visibilità ridotta",
+      "Cielo quasi sereno e buona visibilità"
+    ],
+    "a": 2,
+    "e": "È una nube spessa e grigia, tipica del fronte caldo, con precipitazioni lunghe e regolari."
+  },
+  {
+    "id": "meteorology-015",
+    "q": "Nubi lenticolari (Ac lenticularis) sopra o sottovento a una catena montuosa indicano:",
+    "o": [
+      "Aria molto stabile, con assenza di turbolenza anche sottovento ai rilievi",
+      "Onde orografiche, con possibili forti discendenze e turbolenza",
+      "Imminente formazione di nebbia",
+      "Un fronte caldo in arrivo"
+    ],
+    "a": 1,
+    "e": "Le lenticolari si formano sulle creste delle onde create dal vento che scavalca i rilievi."
+  },
+  {
+    "id": "meteorology-016",
+    "q": "La nebbia da irraggiamento si forma tipicamente con:",
+    "o": [
+      "Notte serena, vento debole e aria umida sulla terraferma",
+      "Aria calda e umida che scorre lentamente sopra un mare più freddo",
+      "Cielo coperto e vento forte",
+      "Aria fredda che scorre su acqua calda"
+    ],
+    "a": 0,
+    "e": "Di notte il suolo perde calore verso un cielo sereno e raffredda l'aria sopra fino al punto di rugiada."
+  },
+  {
+    "id": "meteorology-017",
+    "q": "La nebbia da avvezione si forma quando:",
+    "o": [
+      "L'aria sale lungo un pendio",
+      "Aria calda e umida scorre sopra una superficie più fredda",
+      "Il suolo si raffredda di notte con cielo sereno",
+      "Aria fredda e secca scorre sopra una distesa d'acqua più calda"
+    ],
+    "a": 1,
+    "e": "L'aria si raffredda dal basso spostandosi; a differenza di quella da irraggiamento, può esserci anche con vento moderato."
+  },
+  {
+    "id": "meteorology-018",
+    "q": "Nel METAR la sigla BR indica:",
+    "o": [
+      "Nebbia, con visibilità sotto 1000 m",
+      "Pioggia debole",
+      "Foschia secca dovuta a particelle di polvere o fumo",
+      "Foschia umida, con visibilità tra 1000 e 5000 m"
+    ],
+    "a": 3,
+    "e": "BR (dal francese brume) è la foschia umida; HZ è quella secca."
+  },
+  {
+    "id": "meteorology-019",
+    "q": "All'avvicinarsi di un fronte caldo, la sequenza tipica delle nubi è:",
+    "o": [
+      "Cirri, cirrostrati, altostrati, nembostrati",
+      "Cumuli, altocumuli, cirri",
+      "Nembostrati, altostrati, cirrostrati, cirri",
+      "Cumulonembi, cumuli, stratocumuli"
+    ],
+    "a": 0,
+    "e": "Le nubi si abbassano e ispessiscono man mano che il fronte si avvicina."
+  },
+  {
+    "id": "meteorology-020",
+    "q": "Al passaggio di un fronte freddo (emisfero nord) si osserva tipicamente:",
+    "o": [
+      "Aumento della temperatura, calo della pressione e vento che gira in senso antiorario",
+      "Calo della pressione e aumento dell'umidità per molte ore",
+      "Calo della temperatura, aumento della pressione e vento che gira in senso orario",
+      "Temperatura e pressione invariate"
+    ],
+    "a": 2,
+    "e": "Dietro il fronte arriva aria più fredda; la pressione risale e il vento ruota in senso orario (veering)."
+  },
+  {
+    "id": "meteorology-021",
+    "q": "Perché si formi un temporale servono:",
+    "o": [
+      "Inversione termica, aria secca e alta pressione",
+      "Aria stabile, umidità elevata e un vento forte e costante in tutti gli strati",
+      "Aria fredda, cielo sereno e calma di vento",
+      "Aria instabile, umidità sufficiente e un meccanismo di sollevamento"
+    ],
+    "a": 3,
+    "e": "Senza instabilità, umidità e una spinta iniziale (calore, rilievi, fronti) il cumulonembo non nasce."
+  },
+  {
+    "id": "meteorology-022",
+    "q": "Lo stadio di maturità di un temporale si riconosce perché:",
+    "o": [
+      "Ci sono insieme correnti ascendenti e discendenti e la precipitazione arriva al suolo",
+      "La nube si sta dissolvendo",
+      "Ci sono solo correnti ascendenti",
+      "Ci sono solo correnti discendenti deboli"
+    ],
+    "a": 0,
+    "e": "La maturità inizia quando la pioggia raggiunge il suolo; è la fase più pericolosa."
+  },
+  {
+    "id": "meteorology-023",
+    "q": "Il ghiaccio vetroso (clear ice) si forma tipicamente con:",
+    "o": [
+      "Cristalli di ghiaccio secchi sopra -40 °C",
+      "Grosse gocce sopraffuse a temperature poco sotto lo zero",
+      "Aria limpida e secca sotto lo zero",
+      "Piccole gocce sopraffuse che congelano subito a temperature molto basse"
+    ],
+    "a": 1,
+    "e": "Le gocce grandi congelano lentamente, scorrono sull'ala e formano uno strato trasparente, duro e pesante."
+  },
+  {
+    "id": "meteorology-024",
+    "q": "Il ghiaccio al carburatore:",
+    "o": [
+      "Si forma solo a piena potenza",
+      "Si forma solo volando in nube",
+      "Si può formare anche con temperature esterne ben sopra 0 °C, se l'umidità è alta",
+      "Si forma solo con temperature esterne sotto 0 °C, perché l'acqua deve già essere ghiacciata"
+    ],
+    "a": 2,
+    "e": "L'evaporazione del carburante e il calo di pressione nel venturi raffreddano l'aria anche di oltre 20 °C."
+  },
+  {
+    "id": "meteorology-025",
+    "q": "Secondo la legge di Buys-Ballot, nell'emisfero nord, con il vento alle spalle la bassa pressione si trova:",
+    "o": [
+      "A sinistra",
+      "Dietro",
+      "A destra",
+      "Davanti"
+    ],
+    "a": 0,
+    "e": "Nell'emisfero nord il vento lascia la bassa pressione a sinistra; nell'emisfero sud a destra."
+  },
+  {
+    "id": "meteorology-026",
+    "q": "Il vento geostrofico:",
+    "o": [
+      "Esiste solo vicino al suolo",
+      "Soffia parallelo alle isobare, al di sopra dello strato d'attrito",
+      "Soffia dall'alta verso la bassa pressione attraversando le isobare",
+      "Soffia perpendicolare alle isobare verso la bassa pressione"
+    ],
+    "a": 1,
+    "e": "È l'equilibrio tra forza di pressione e forza di Coriolis, senza l'attrito del suolo."
+  },
+  {
+    "id": "meteorology-027",
+    "q": "Scendendo da circa 2000 ft verso il suolo (emisfero nord), il vento di norma:",
+    "o": [
+      "Resta invariato",
+      "Aumenta e ruota in senso orario",
+      "Diminuisce e ruota in senso antiorario",
+      "Diminuisce e ruota in senso orario"
+    ],
+    "a": 2,
+    "e": "L'attrito rallenta il vento e lo fa piegare verso la bassa pressione (backing)."
+  },
+  {
+    "id": "meteorology-028",
+    "q": "La brezza di mare soffia:",
+    "o": [
+      "Di notte, dalla terra verso il mare",
+      "Di giorno, dalla terra verso il mare",
+      "Di notte, dal mare verso la terra",
+      "Di giorno, dal mare verso la terra"
+    ],
+    "a": 3,
+    "e": "Di giorno la terra si scalda più del mare: l'aria sale sulla terra e viene richiamata aria dal mare."
+  },
+  {
+    "id": "meteorology-029",
+    "q": "Il föhn è:",
+    "o": [
+      "Un vento caldo e secco sul versante sottovento di una catena montuosa",
+      "Una brezza di valle diurna",
+      "Un vento freddo e umido che soffia sul versante sopravento della catena montuosa",
+      "Un vento freddo che scende dai ghiacciai di notte"
+    ],
+    "a": 0,
+    "e": "Sopravento l'aria sale, condensa e scarica pioggia; sottovento scende secca e si scalda di più."
+  },
+  {
+    "id": "meteorology-030",
+    "q": "La bora è:",
+    "o": [
+      "Un vento caldo e umido da sud-est proveniente dall'Africa",
+      "Un vento freddo e secco da nord-est che soffia sull'Adriatico",
+      "Una brezza notturna di valle",
+      "Un vento caldo da ovest tipico della Pianura Padana"
+    ],
+    "a": 1,
+    "e": "La bora scende con raffiche violente dalle alture verso Trieste e l'Adriatico; quello caldo da sud-est è lo scirocco."
+  },
+  {
+    "id": "meteorology-031",
+    "q": "Una massa d'aria fredda che si sposta su una superficie più calda tende a diventare:",
+    "o": [
+      "Stabile, con inversione al suolo",
+      "Stabile, con nebbia e nubi stratiformi",
+      "Instabile, con nubi cumuliformi e rovesci",
+      "Secca e limpida, senza nubi"
+    ],
+    "a": 2,
+    "e": "Scaldata dal basso, l'aria fredda diventa instabile e sale formando cumuli."
+  },
+  {
+    "id": "meteorology-032",
+    "q": "Nei METAR e nei TAF la direzione del vento è riferita:",
+    "o": [
+      "Al nord di griglia",
+      "Alla direzione della pista in uso",
+      "Al nord magnetico",
+      "Al nord vero"
+    ],
+    "a": 3,
+    "e": "METAR e TAF usano il nord vero; le informazioni date da torre e ATIS sono riferite al nord magnetico."
+  },
+  {
+    "id": "meteorology-033",
+    "q": "METAR LIRF 241050Z 24012G25KT 9999 SCT030 18/09 Q1015 NOSIG. Il vento è:",
+    "o": [
+      "Da 240° a 12 kt, con raffiche fino a 25 kt",
+      "Verso 240° a 12 kt, con raffiche fino a 25 kt",
+      "Da 120° a 24 kt, con raffiche fino a 25 kt",
+      "Da 240° a 25 kt, con raffiche fino a 12 kt"
+    ],
+    "a": 0,
+    "e": "24012G25KT: direzione di provenienza 240°, 12 kt di media, raffiche (G) a 25 kt."
+  },
+  {
+    "id": "meteorology-034",
+    "q": "METAR LIRF 241050Z 24012G25KT 9999 SCT030 18/09 Q1015 NOSIG. Cosa indica 'SCT030'?",
+    "o": [
+      "Poche nubi (1-2 ottavi) con base a 3000 ft sul livello del mare",
+      "Nubi sparse (3-4 ottavi) con base a 300 ft sopra l'aeroporto",
+      "Cielo coperto (8 ottavi) con base a 3000 ft",
+      "Nubi sparse (3-4 ottavi) con base a 3000 ft sopra l'aeroporto"
+    ],
+    "a": 3,
+    "e": "SCT = scattered, 3-4 ottavi; l'altezza è in centinaia di piedi sopra l'aeroporto: 030 = 3000 ft."
+  },
+  {
+    "id": "meteorology-035",
+    "q": "METAR LIRF 241050Z 24012G25KT 9999 SCT030 18/09 Q1015 NOSIG. Cosa indica 'NOSIG'?",
+    "o": [
+      "Stazione senza osservatore",
+      "Nessun cambiamento significativo previsto nelle 2 ore successive",
+      "Nessuna nube significativa",
+      "Nessun fenomeno meteo significativo in atto sull'aeroporto al momento dell'osservazione"
+    ],
+    "a": 1,
+    "e": "NOSIG è una previsione di tendenza: per le prossime 2 ore non si attendono cambiamenti significativi."
+  },
+  {
+    "id": "meteorology-036",
+    "q": "Nel METAR, 'CAVOK' significa:",
+    "o": [
+      "Visibilità di almeno 8 km e nessuna precipitazione",
+      "Cielo completamente sereno e vento calmo",
+      "Visibilità di 10 km o più, nessuna nube sotto 5000 ft (o sotto la più alta altitudine minima di settore), nessun CB/TCU e nessun fenomeno significativo",
+      "Visibilità superiore a 5 km e base delle nubi sopra 1500 ft"
+    ],
+    "a": 2,
+    "e": "CAVOK può esserci anche con nubi, purché sopra 5000 ft o l'altitudine minima di settore più alta, e senza CB o TCU."
+  },
+  {
+    "id": "meteorology-037",
+    "q": "METAR LICC 240850Z 05008KT 3000 BR BKN008 08/07 Q1022. Quali condizioni descrive?",
+    "o": [
+      "Visibilità 3000 m con foschia e nubi da 5-7 ottavi a 800 ft",
+      "Visibilità 300 m con nebbia e cielo coperto a 800 ft",
+      "Visibilità 3000 ft con nebbia e nubi sparse a 8000 ft",
+      "Visibilità 3000 m con pioggia e nubi da 5-7 ottavi a 8000 ft"
+    ],
+    "a": 0,
+    "e": "3000 = 3000 metri, BR = foschia, BKN008 = 5-7 ottavi con base a 800 ft."
+  },
+  {
+    "id": "meteorology-038",
+    "q": "Nel METAR, '+TSRA' significa:",
+    "o": [
+      "Pioggia che gela al contatto",
+      "Temporale con pioggia debole",
+      "Rovesci di pioggia nelle vicinanze",
+      "Temporale con pioggia forte"
+    ],
+    "a": 3,
+    "e": "TS = temporale, RA = pioggia, il '+' indica intensità forte."
+  },
+  {
+    "id": "meteorology-039",
+    "q": "TAF LIMC 241100Z 2412/2518 27010KT 9999 SCT040 TEMPO 2414/2418 4000 SHRA BKN020. Il periodo di validità di questo TAF va:",
+    "o": [
+      "Dalle 12 UTC alle 18 UTC del giorno 24",
+      "Dalle 12 UTC del giorno 24 alle 18 UTC del giorno 25",
+      "Dalle 24 UTC del giorno 12 alle 25 UTC del giorno 18",
+      "Dalle 11 UTC del giorno 24 alle 11 UTC del giorno 25"
+    ],
+    "a": 1,
+    "e": "2412/2518 si legge giorno-ora: dal 24 alle 12Z al 25 alle 18Z. 241100Z è l'ora di emissione."
+  },
+  {
+    "id": "meteorology-040",
+    "q": "In un TAF, il gruppo TEMPO indica:",
+    "o": [
+      "Una probabilità del 30% che il fenomeno si verifichi",
+      "Le condizioni previste all'ora esatta indicata",
+      "Variazioni temporanee, ciascuna di meno di un'ora e in totale meno di metà del periodo indicato",
+      "Un cambiamento graduale e permanente delle condizioni"
+    ],
+    "a": 2,
+    "e": "TEMPO descrive fluttuazioni brevi; un cambiamento permanente si indica con BECMG."
+  },
+  {
+    "id": "meteorology-041",
+    "q": "Un SIGMET è un avviso riguardante:",
+    "o": [
+      "La chiusura di una pista per lavori",
+      "L'osservazione oraria di un aeroporto",
+      "Fenomeni meteo pericolosi in rotta, come temporali, turbolenza forte o ghiaccio forte",
+      "Le previsioni dettagliate per un singolo aeroporto, valide per tutte le successive 24 ore"
+    ],
+    "a": 2,
+    "e": "I SIGMET avvisano di fenomeni significativi per tutti gli aeromobili; il TAF è la previsione d'aeroporto e il METAR l'osservazione."
+  },
+  {
+    "id": "meteorology-042",
+    "q": "Il QFE è:",
+    "o": [
+      "La pressione standard di 1013,25 hPa",
+      "La pressione riportata al livello del mare secondo l'ISA",
+      "La pressione misurata alla quota di crociera",
+      "La pressione atmosferica al livello dell'aeroporto"
+    ],
+    "a": 3,
+    "e": "Con il QFE impostato l'altimetro indica l'altezza sopra l'aeroporto; con il QNH indica l'altitudine."
+  },
+  {
+    "id": "meteorology-043",
+    "q": "Voli ad altitudine indicata costante verso una zona di pressione più bassa senza aggiornare il QNH. L'altitudine reale:",
+    "o": [
+      "Diminuisce: sei più basso di quanto indica l'altimetro",
+      "Aumenta: sei più alto di quanto indica il tuo altimetro",
+      "Cambia solo se cambia la temperatura",
+      "Resta uguale"
+    ],
+    "a": 0,
+    "e": "Dall'alta alla bassa pressione l'altimetro indica troppo: l'aereo si abbassa senza che il pilota se ne accorga."
+  },
+  {
+    "id": "meteorology-044",
+    "q": "In aria molto più fredda dell'ISA, con l'altimetro regolato correttamente sul QNH, l'altitudine reale è:",
+    "o": [
+      "Uguale a quella indicata",
+      "Più bassa di quella indicata",
+      "Più alta solo sotto 1000 ft",
+      "Più alta di quella indicata"
+    ],
+    "a": 1,
+    "e": "L'aria fredda è più densa e 'schiacciata': gli strati di pressione sono più bassi e l'aereo è più vicino al terreno."
+  },
+  {
+    "id": "meteorology-045",
+    "q": "Attraversando una microburst durante l'avvicinamento, la sequenza tipica è:",
+    "o": [
+      "Solo turbolenza leggera senza variazioni di velocità",
+      "Prima vento contrario in aumento, poi corrente discendente e forte vento in coda",
+      "Prima vento in coda e corrente discendente, poi vento contrario in forte e rapido aumento",
+      "Solo una forte corrente ascendente"
+    ],
+    "a": 1,
+    "e": "Il vento contrario iniziale fa salire velocità e quota; poi la discendente e il vento in coda fanno perdere entrambe, vicino al suolo."
+  }
+]

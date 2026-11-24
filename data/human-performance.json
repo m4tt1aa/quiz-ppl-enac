@@ -1,0 +1,422 @@
+[
+  {
+    "id": "human-performance-001",
+    "q": "Salendo di quota, la percentuale di ossigeno nell'atmosfera:",
+    "o": [
+      "Resta circa il 21%",
+      "Si dimezza ogni 10.000 ft",
+      "Aumenta leggermente",
+      "Diminuisce in proporzione alla quota"
+    ],
+    "a": 0,
+    "e": "La percentuale non cambia: è la pressione totale, e quindi la pressione parziale dell'ossigeno, a diminuire."
+  },
+  {
+    "id": "human-performance-002",
+    "q": "L'ipossia in quota è dovuta principalmente:",
+    "o": [
+      "All'aumento dell'anidride carbonica nell'aria",
+      "Alla diminuzione della pressione parziale dell'ossigeno",
+      "Alla diminuzione della percentuale di ossigeno nell'aria",
+      "Al calo della temperatura esterna"
+    ],
+    "a": 1,
+    "e": "Con meno pressione l'ossigeno passa meno facilmente dagli alveoli al sangue."
+  },
+  {
+    "id": "human-performance-003",
+    "q": "Perché l'ipossia è particolarmente pericolosa per un pilota?",
+    "o": [
+      "Perché compare solo sopra i 25.000 ft, dove i piccoli aerei non arrivano quasi mai",
+      "Perché provoca sempre un forte dolore al petto",
+      "Perché si manifesta subito con perdita di conoscenza improvvisa",
+      "Perché è subdola: spesso non ci si accorge dei sintomi e si può anzi provare euforia"
+    ],
+    "a": 3,
+    "e": "Il giudizio peggiora prima che ci si renda conto del problema, e il pilota può sentirsi perfino meglio del normale."
+  },
+  {
+    "id": "human-performance-004",
+    "q": "L'avvelenamento da monossido di carbonio provoca un'ipossia di tipo:",
+    "o": [
+      "Ipossico",
+      "Istotossico",
+      "Anemico",
+      "Stagnante"
+    ],
+    "a": 2,
+    "e": "Il CO occupa l'emoglobina, quindi il sangue trasporta meno ossigeno: è un'ipossia anemica."
+  },
+  {
+    "id": "human-performance-005",
+    "q": "In volo sospetti un avvelenamento da monossido di carbonio. Cosa fai?",
+    "o": [
+      "Aumenti il riscaldamento al massimo e sali di quota per allontanarti dal gas",
+      "Chiudi tutte le prese d'aria per non far entrare gas",
+      "Chiudi il riscaldamento cabina, apri le prese d'aria esterna e atterri appena possibile",
+      "Prosegui normalmente: il CO ha un odore che ti avviserebbe"
+    ],
+    "a": 2,
+    "e": "Il CO di solito arriva dal riscaldamento (scambiatore sullo scarico): va escluso, ventilato l'abitacolo e si atterra."
+  },
+  {
+    "id": "human-performance-006",
+    "q": "L'iperventilazione provoca:",
+    "o": [
+      "Un accumulo di monossido di carbonio nel sangue",
+      "Un eccesso di azoto nei tessuti",
+      "Un eccesso di anidride carbonica nel sangue",
+      "Un'eccessiva eliminazione di anidride carbonica dal sangue"
+    ],
+    "a": 3,
+    "e": "Respirando troppo in fretta si butta fuori troppa CO2; ne derivano formicolii, vertigini e spasmi."
+  },
+  {
+    "id": "human-performance-007",
+    "q": "Qual è il rimedio corretto per l'iperventilazione dovuta all'ansia?",
+    "o": [
+      "Salire di quota",
+      "Rallentare volontariamente il ritmo del respiro, ad esempio parlando ad alta voce",
+      "Respirare più profondamente e più in fretta",
+      "Ridurre l'aria fresca in cabina e aumentare il riscaldamento per stare più rilassati e al caldo"
+    ],
+    "a": 1,
+    "e": "Rallentando il respiro la CO2 torna ai livelli normali; parlare aiuta a farlo."
+  },
+  {
+    "id": "human-performance-008",
+    "q": "Le cellule della retina più adatte alla visione notturna sono:",
+    "o": [
+      "I bastoncelli",
+      "Le cellule della fovea",
+      "I coni",
+      "Le cellule del punto cieco"
+    ],
+    "a": 0,
+    "e": "I bastoncelli funzionano con poca luce e stanno ai lati della retina; i coni servono per colori e dettagli."
+  },
+  {
+    "id": "human-performance-009",
+    "q": "Di notte, per vedere meglio un oggetto poco luminoso, conviene:",
+    "o": [
+      "Chiudere un occhio",
+      "Fissarlo direttamente al centro",
+      "Muovere continuamente gli occhi senza mai fermarsi",
+      "Guardare leggermente di lato rispetto all'oggetto"
+    ],
+    "a": 3,
+    "e": "Al centro della retina (fovea) ci sono solo coni, poco sensibili al buio; guardando di lato si usano i bastoncelli."
+  },
+  {
+    "id": "human-performance-010",
+    "q": "Un aereo in rotta di collisione con il tuo, visto dal parabrezza:",
+    "o": [
+      "Si sposta rapidamente in orizzontale",
+      "Resta fermo nello stesso punto e sembra solo ingrandirsi",
+      "Si sposta costantemente verso l'alto",
+      "Diventa sempre più piccolo"
+    ],
+    "a": 1,
+    "e": "Senza movimento apparente è difficile da notare: è proprio il traffico in collisione."
+  },
+  {
+    "id": "human-performance-011",
+    "q": "La tecnica di scansione visiva consigliata per cercare traffico è:",
+    "o": [
+      "Spostare lo sguardo per settori di circa 10°, fermandosi su ciascuno circa un secondo",
+      "Guardare fuori solo quando la radio segnala traffico",
+      "Fissare un unico punto all'orizzonte",
+      "Muovere lo sguardo in modo continuo e veloce da un lato all'altro dell'orizzonte, senza fermarsi"
+    ],
+    "a": 0,
+    "e": "L'occhio vede bene solo da fermo: servono brevi pause su settori piccoli."
+  },
+  {
+    "id": "human-performance-012",
+    "q": "La miopia da campo vuoto (empty field myopia) è:",
+    "o": [
+      "La perdita della visione periferica dovuta all'ipossia, che compare soprattutto sopra i 10.000 ft di notte",
+      "L'incapacità di vedere i colori di notte",
+      "La tendenza degli occhi a mettere a fuoco a breve distanza quando fuori non c'è nulla da guardare",
+      "Un abbagliamento causato dal sole basso"
+    ],
+    "a": 2,
+    "e": "In un cielo uniforme l'occhio si mette a fuoco a 1-2 metri e il traffico lontano non si vede."
+  },
+  {
+    "id": "human-performance-013",
+    "q": "Avvicinandosi a una pista in salita (upsloping), si tende ad avere l'impressione di essere:",
+    "o": [
+      "Troppo bassi, con il rischio di fare un avvicinamento troppo alto",
+      "Troppo veloci",
+      "Fuori allineamento a destra",
+      "Troppo alti, con il rischio di fare un avvicinamento troppo basso"
+    ],
+    "a": 3,
+    "e": "La pista in salita sembra più alta e corta del normale: il pilota corregge scendendo troppo."
+  },
+  {
+    "id": "human-performance-014",
+    "q": "Un avvicinamento notturno su una pista senza luci intorno (black hole) porta tipicamente a:",
+    "o": [
+      "Volare troppo alti",
+      "Volare troppo bassi",
+      "Atterrare troppo lunghi",
+      "Sopravvalutare la velocità"
+    ],
+    "a": 1,
+    "e": "Senza riferimenti al suolo il pilota si sente più alto del reale e rischia di toccare terra prima della pista."
+  },
+  {
+    "id": "human-performance-015",
+    "q": "Fissando a lungo una luce isolata nel buio, questa sembra muoversi. È il fenomeno detto:",
+    "o": [
+      "Effetto Coriolis",
+      "Miopia da campo vuoto",
+      "Autocinesi",
+      "Falso orizzonte"
+    ],
+    "a": 2,
+    "e": "Nell'autocinesi una luce ferma sembra spostarsi; si evita spostando spesso lo sguardo."
+  },
+  {
+    "id": "human-performance-016",
+    "q": "I canali semicircolari dell'orecchio interno rilevano:",
+    "o": [
+      "Le accelerazioni angolari (rotazioni)",
+      "I suoni ad alta frequenza",
+      "Le accelerazioni lineari e la gravità",
+      "Le variazioni di pressione"
+    ],
+    "a": 0,
+    "e": "I canali semicircolari sentono le rotazioni; gli otoliti le accelerazioni lineari e la posizione rispetto alla gravità."
+  },
+  {
+    "id": "human-performance-017",
+    "q": "Senza riferimenti esterni, dopo una lunga virata coordinata a rateo costante, si riportano le ali livellate. Che sensazione si prova?",
+    "o": [
+      "Di salire bruscamente",
+      "Di continuare a virare nello stesso verso, più stretti",
+      "Di virare nel verso opposto",
+      "Di essere correttamente livellati"
+    ],
+    "a": 2,
+    "e": "Durante la virata costante il fluido smette di muoversi; uscendo, il canale segnala una rotazione opposta (leans)."
+  },
+  {
+    "id": "human-performance-018",
+    "q": "Una forte accelerazione in avanti senza riferimenti visivi, per esempio in un decollo notturno, può dare l'illusione di:",
+    "o": [
+      "Cabrare (muso in alto)",
+      "Virare a destra",
+      "Rallentare",
+      "Picchiare (muso in basso)"
+    ],
+    "a": 0,
+    "e": "È l'illusione somatogravica: il pilota rischia di abbassare il muso proprio quando è vicino al suolo."
+  },
+  {
+    "id": "human-performance-019",
+    "q": "L'illusione di Coriolis, molto disorientante, è provocata soprattutto da:",
+    "o": [
+      "Una lunga crociera rettilinea",
+      "Un movimento brusco della testa durante una virata",
+      "Un atterraggio con vento al traverso",
+      "Una luce fissa osservata a lungo"
+    ],
+    "a": 1,
+    "e": "Muovere la testa mentre si vira stimola più canali insieme e dà una sensazione violenta di rotazione."
+  },
+  {
+    "id": "human-performance-020",
+    "q": "In caso di disorientamento spaziale in nube, la cosa giusta da fare è:",
+    "o": [
+      "Fidarsi delle sensazioni dell'orecchio interno",
+      "Muovere la testa da un lato all'altro per ritrovare l'orientamento",
+      "Chiudere gli occhi per qualche secondo",
+      "Fidarsi degli strumenti e ignorare le sensazioni del corpo"
+    ],
+    "a": 3,
+    "e": "Senza riferimenti esterni i sensi del corpo sbagliano facilmente: gli strumenti no."
+  },
+  {
+    "id": "human-performance-021",
+    "q": "Con il raffreddore, i problemi all'orecchio medio (barotrauma) sono più probabili:",
+    "o": [
+      "In salita",
+      "In crociera livellata",
+      "Solo sopra 10.000 ft",
+      "In discesa"
+    ],
+    "a": 3,
+    "e": "In discesa l'aria deve rientrare nell'orecchio medio dalla tromba di Eustachio, che con il raffreddore è chiusa."
+  },
+  {
+    "id": "human-performance-022",
+    "q": "Il rumore può danneggiare l'udito in modo permanente in caso di esposizione prolungata sopra circa:",
+    "o": [
+      "140 dB soltanto",
+      "60 dB",
+      "85-90 dB",
+      "40 dB"
+    ],
+    "a": 2,
+    "e": "Oltre 85-90 dB, per ore, il danno si accumula: per questo in cabina si usano cuffie che attenuano il rumore."
+  },
+  {
+    "id": "human-performance-023",
+    "q": "Cosa accelera l'eliminazione dell'alcol dal sangue?",
+    "o": [
+      "Una doccia fredda",
+      "Nulla: conta solo il tempo",
+      "Respirare ossigeno puro",
+      "Il caffè"
+    ],
+    "a": 1,
+    "e": "Il fegato smaltisce l'alcol a velocità più o meno costante; nessun rimedio la aumenta."
+  },
+  {
+    "id": "human-performance-024",
+    "q": "Volare poco dopo un'immersione con autorespiratore è pericoloso perché:",
+    "o": [
+      "L'azoto disciolto nei tessuti può formare bolle con la bassa pressione (malattia da decompressione)",
+      "L'acqua nelle orecchie altera la vista",
+      "Il corpo ha accumulato troppo ossigeno respirando dalle bombole, e questo in quota provoca svenimenti",
+      "Aumenta il rischio di iperventilazione"
+    ],
+    "a": 0,
+    "e": "Dopo l'immersione il corpo è carico di azoto: la quota riduce la pressione e l'azoto esce sotto forma di bolle."
+  },
+  {
+    "id": "human-performance-025",
+    "q": "Un pilota inizia una terapia con un nuovo farmaco su prescrizione. Prima di volare dovrebbe:",
+    "o": [
+      "Aspettare solo 2 ore dall'assunzione",
+      "Volare normalmente se si sente bene",
+      "Dimezzare la dose nei giorni di volo",
+      "Chiedere il parere di un medico aeronautico (AME)"
+    ],
+    "a": 3,
+    "e": "Part-MED chiede di consultare un AME per farmaci assunti regolarmente: molti hanno effetti che il pilota non avverte."
+  },
+  {
+    "id": "human-performance-026",
+    "q": "L'atteggiamento pericoloso detto 'invulnerabilità' si riconosce in pensieri come:",
+    "o": [
+      "'Tanto non dipende da me'",
+      "'Le regole non valgono per me'",
+      "'A me non può succedere'",
+      "'Devo fare qualcosa, subito'"
+    ],
+    "a": 2,
+    "e": "Le altre frasi corrispondono ad anti-autorità, rassegnazione e impulsività."
+  },
+  {
+    "id": "human-performance-027",
+    "q": "Secondo la curva di Yerkes-Dodson, le prestazioni sono migliori con:",
+    "o": [
+      "Una stimolazione molto alta",
+      "Un livello moderato di stimolazione",
+      "Una stimolazione minima, quasi noia",
+      "Qualsiasi livello: la stimolazione non conta"
+    ],
+    "a": 1,
+    "e": "Troppo poco stimolo porta a disattenzione, troppo a stress e confusione; il meglio sta nel mezzo."
+  },
+  {
+    "id": "human-performance-028",
+    "q": "La memoria a breve termine può contenere in media circa:",
+    "o": [
+      "7 elementi, più o meno 2",
+      "20 elementi",
+      "2 elementi",
+      "Un numero illimitato di elementi, se ci si concentra"
+    ],
+    "a": 0,
+    "e": "È poca e svanisce in fretta: per questo le autorizzazioni ATC vanno scritte e ripetute."
+  },
+  {
+    "id": "human-performance-029",
+    "q": "La 'sindrome della meta' (get-there-itis) è:",
+    "o": [
+      "La paura di volare in zone sconosciute",
+      "L'abitudine di arrivare sempre in anticipo",
+      "La stanchezza accumulata dopo molti voli lunghi fatti uno dopo l'altro senza riposare abbastanza",
+      "La tendenza a continuare con il piano originale nonostante i segnali che consiglierebbero di cambiarlo"
+    ],
+    "a": 3,
+    "e": "La voglia di arrivare spinge a ignorare meteo e carburante che peggiorano: è una causa classica di incidenti VFR."
+  },
+  {
+    "id": "human-performance-030",
+    "q": "Il 'confirmation bias' è la tendenza a:",
+    "o": [
+      "Ripetere due volte le checklist",
+      "Chiedere sempre conferma di ogni autorizzazione ricevuta dall'ATC prima di eseguirla",
+      "Cercare e accettare solo le informazioni che confermano ciò che già si pensa",
+      "Fidarsi solo degli strumenti"
+    ],
+    "a": 2,
+    "e": "Si scartano i dati che contraddicono l'idea iniziale, per esempio sulla propria posizione."
+  },
+  {
+    "id": "human-performance-031",
+    "q": "Nel modello TEM (Threat and Error Management), quale di questi è un esempio di minaccia (threat)?",
+    "o": [
+      "Un temporale previsto lungo la rotta",
+      "Il pilota imposta la frequenza sbagliata",
+      "L'aereo vola 300 ft sotto la quota assegnata",
+      "Il pilota dimentica di accendere la pompa ausiliaria"
+    ],
+    "a": 0,
+    "e": "Una minaccia nasce fuori dall'equipaggio; gli sbagli del pilota sono errori e la quota sbagliata è uno stato indesiderato dell'aereo."
+  },
+  {
+    "id": "human-performance-032",
+    "q": "Un pilota vuole abbassare i flap ma, distratto, sposta un'altra leva. Questo errore è:",
+    "o": [
+      "Un mistake (errore di pianificazione)",
+      "Uno slip (errore di esecuzione)",
+      "Una violazione",
+      "Un lapse (dimenticanza)"
+    ],
+    "a": 1,
+    "e": "L'intenzione era giusta ma l'azione è uscita sbagliata: è uno slip. Il lapse è un vuoto di memoria."
+  },
+  {
+    "id": "human-performance-033",
+    "q": "Secondo il modello 'a formaggio svizzero' di Reason, un incidente avviene quando:",
+    "o": [
+      "Si guasta un solo componente critico",
+      "Si allineano più falle presenti in diversi livelli di difesa",
+      "Le regole sono troppe e confuse",
+      "Un singolo pilota commette un errore grave"
+    ],
+    "a": 1,
+    "e": "Ogni barriera ha dei buchi; l'incidente passa solo quando i buchi di più barriere si allineano."
+  },
+  {
+    "id": "human-performance-034",
+    "q": "Durante una virata stretta con forti G positivi, la vista si offusca (greyout) perché:",
+    "o": [
+      "L'aria in cabina contiene meno ossigeno",
+      "Aumenta la pressione nell'orecchio medio",
+      "Il sangue si accumula nella testa e aumenta la pressione dentro gli occhi e nel cervello",
+      "Il sangue si sposta verso le gambe e arriva meno agli occhi e al cervello"
+    ],
+    "a": 3,
+    "e": "Con G positivi il sangue scende verso il basso: prima si perde la vista (greyout, blackout), poi la coscienza."
+  },
+  {
+    "id": "human-performance-035",
+    "q": "Primo soccorso: come si tratta una piccola ustione?",
+    "o": [
+      "Coprendola con burro o olio",
+      "Applicando il ghiaccio direttamente sulla pelle",
+      "Raffreddandola con acqua fresca corrente per diversi minuti",
+      "Rompendo subito le vesciche"
+    ],
+    "a": 2,
+    "e": "L'acqua fresca abbassa la temperatura dei tessuti e limita il danno; burro e ghiaccio diretto peggiorano."
+  }
+]

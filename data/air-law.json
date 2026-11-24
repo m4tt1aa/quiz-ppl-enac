@@ -1,0 +1,542 @@
+[
+  {
+    "id": "air-law-001",
+    "q": "La Convenzione di Chicago, da cui nasce l'ICAO, è stata firmata nel:",
+    "o": [
+      "1956",
+      "1977",
+      "1944",
+      "1919"
+    ],
+    "a": 2,
+    "e": "Fu firmata a Chicago il 7 dicembre 1944 ed è la base di tutto il diritto aeronautico internazionale."
+  },
+  {
+    "id": "air-law-002",
+    "q": "Quale Annesso ICAO contiene le regole dell'aria?",
+    "o": [
+      "Annesso 11",
+      "Annesso 2",
+      "Annesso 14",
+      "Annesso 6"
+    ],
+    "a": 1,
+    "e": "Le regole dell'aria sono nell'Annesso 2; in Europa sono riprese e dettagliate dal regolamento SERA."
+  },
+  {
+    "id": "air-law-003",
+    "q": "Cosa prevede la prima libertà dell'aria?",
+    "o": [
+      "Sorvolare il territorio di un altro Stato senza atterrarvi",
+      "Atterrare in un altro Stato per scopi non commerciali",
+      "Sbarcare in un altro Stato passeggeri imbarcati nel proprio",
+      "Trasportare passeggeri tra due città dello stesso Stato estero"
+    ],
+    "a": 0,
+    "e": "La prima libertà è il semplice diritto di sorvolo; la seconda è lo scalo tecnico senza fini commerciali."
+  },
+  {
+    "id": "air-law-004",
+    "q": "In spazio aereo di classe D, sotto FL100, le minime VMC per un volo VFR sono:",
+    "o": [
+      "Visibilità 5 km, fuori dalle nubi e con la superficie in vista",
+      "Visibilità 1500 m, 1000 m in orizzontale e 150 m in verticale dalle nubi",
+      "Visibilità 8 km, 1500 m in orizzontale e 300 m in verticale dalle nubi",
+      "Visibilità 5 km, 1500 m in orizzontale e 300 m in verticale dalle nubi"
+    ],
+    "a": 3,
+    "e": "Nelle classi B-G (a parte il caso della bassa quota in F e G) sotto FL100 servono 5 km di visibilità e 1500 m / 300 m (1000 ft) dalle nubi."
+  },
+  {
+    "id": "air-law-005",
+    "q": "A FL100 e al di sopra, in classe C, D o E, la visibilità in volo minima per il VFR è:",
+    "o": [
+      "5 km",
+      "1500 m",
+      "8 km",
+      "10 km"
+    ],
+    "a": 2,
+    "e": "Da 3050 m AMSL (FL100) in su la visibilità minima sale da 5 a 8 km."
+  },
+  {
+    "id": "air-law-006",
+    "q": "In classe G, a 3000 ft AMSL o meno (o entro 1000 ft dal terreno se più alto), le minime VMC SERA di base per un aeroplano sono:",
+    "o": [
+      "Visibilità 5 km, fuori dalle nubi e con la superficie in vista",
+      "Visibilità 1500 m e 300 m in verticale dalle nubi",
+      "Visibilità 5 km, 1500 m in orizzontale e 300 m in verticale dalle nubi",
+      "Visibilità 8 km e fuori dalle nubi"
+    ],
+    "a": 0,
+    "e": "A bassa quota in F e G basta stare fuori dalle nubi e vedere la superficie, con 5 km di visibilità (che lo Stato può ridurre in certi casi)."
+  },
+  {
+    "id": "air-law-007",
+    "q": "Per un volo VFR speciale in aeroplano all'interno di una CTR, la visibilità in volo minima è:",
+    "o": [
+      "5 km",
+      "800 m",
+      "3000 m",
+      "1500 m"
+    ],
+    "a": 3,
+    "e": "Il VFR speciale richiede almeno 1500 m di visibilità per gli aeroplani (800 m per gli elicotteri)."
+  },
+  {
+    "id": "air-law-008",
+    "q": "Per decollare o atterrare in VFR speciale in una CTR, la base delle nubi (ceiling) non deve essere inferiore a:",
+    "o": [
+      "1500 ft",
+      "600 ft",
+      "1000 ft",
+      "300 ft"
+    ],
+    "a": 1,
+    "e": "SERA richiede un ceiling di almeno 180 m, cioè 600 ft, oltre a 1500 m di visibilità al suolo."
+  },
+  {
+    "id": "air-law-009",
+    "q": "Due aeroplani a motore convergono più o meno alla stessa quota. Deve dare la precedenza:",
+    "o": [
+      "Quello che ha l'altro alla propria destra",
+      "Quello che ha l'altro alla propria sinistra",
+      "Il più pesante dei due",
+      "Il più veloce dei due"
+    ],
+    "a": 0,
+    "e": "Chi vede l'altro arrivare da destra cede il passo, come nella regola della precedenza a destra."
+  },
+  {
+    "id": "air-law-010",
+    "q": "Due aeroplani volano uno contro l'altro, frontalmente, con rischio di collisione. Cosa devono fare?",
+    "o": [
+      "Il più basso scende e il più alto sale",
+      "Entrambi cambiano prua verso destra",
+      "Solo il più lento cambia prua",
+      "Entrambi cambiano prua verso sinistra"
+    ],
+    "a": 1,
+    "e": "In caso di avvicinamento frontale tutti e due virano a destra."
+  },
+  {
+    "id": "air-law-011",
+    "q": "Un aeroplano a motore e un aliante convergono alla stessa quota; l'aliante si trova alla sinistra dell'aeroplano. Chi deve cedere il passo?",
+    "o": [
+      "Quello che si trova più in basso",
+      "L'aliante, perché ha l'aeroplano alla sua destra",
+      "Nessuno: entrambi virano a destra",
+      "L'aeroplano a motore"
+    ],
+    "a": 3,
+    "e": "Le categorie vengono prima della regola della destra: gli aeromobili a motore cedono sempre il passo agli alianti."
+  },
+  {
+    "id": "air-law-012",
+    "q": "Tra queste categorie, quale ha la precedenza su tutte le altre?",
+    "o": [
+      "Alianti",
+      "Aeroplani che trainano striscioni",
+      "Palloni",
+      "Dirigibili"
+    ],
+    "a": 2,
+    "e": "I palloni sono i meno manovrabili, quindi tutti gli altri devono dare loro la precedenza."
+  },
+  {
+    "id": "air-law-013",
+    "q": "In volo, un segnale luminoso verde fisso dalla torre significa:",
+    "o": [
+      "Atterra e prosegui verso il piazzale",
+      "Cedi il passo e continua a circuitare",
+      "Autorizzato ad atterrare",
+      "Ritorna per atterrare"
+    ],
+    "a": 2,
+    "e": "Verde fisso in volo = autorizzato all'atterraggio; i lampi verdi invece dicono di rientrare per atterrare."
+  },
+  {
+    "id": "air-law-014",
+    "q": "In volo, un segnale luminoso rosso fisso dalla torre significa:",
+    "o": [
+      "Aeroporto non sicuro, non atterrare",
+      "Cedi il passo agli altri aeromobili e continua a circuitare",
+      "Atterra su questo aeroporto e poi prosegui verso il piazzale",
+      "Autorizzato ad atterrare"
+    ],
+    "a": 1,
+    "e": "Rosso fisso in volo vuol dire aspetta: dai precedenza agli altri e resta in circuito."
+  },
+  {
+    "id": "air-law-015",
+    "q": "A terra, lampi verdi dalla torre significano:",
+    "o": [
+      "Fermati",
+      "Autorizzato al decollo",
+      "Ritorna al punto di partenza",
+      "Autorizzato a rullare"
+    ],
+    "a": 3,
+    "e": "A terra il verde fisso è l'autorizzazione al decollo, i lampi verdi quella al rullaggio."
+  },
+  {
+    "id": "air-law-016",
+    "q": "A terra, lampi rossi dalla torre significano:",
+    "o": [
+      "Libera l'area di atterraggio in uso",
+      "Autorizzato al decollo",
+      "Ritorna al punto di partenza",
+      "Fermati"
+    ],
+    "a": 0,
+    "e": "Lampi rossi a terra: togliti dalla pista o dall'area di atterraggio in uso. Il rosso fisso invece significa fermati."
+  },
+  {
+    "id": "air-law-017",
+    "q": "Il codice transponder 7600 indica:",
+    "o": [
+      "Volo VFR senza contatto radio",
+      "Interferenza illecita",
+      "Avaria radio",
+      "Emergenza"
+    ],
+    "a": 2,
+    "e": "7600 = avaria radio, 7700 = emergenza, 7500 = interferenza illecita (dirottamento)."
+  },
+  {
+    "id": "air-law-018",
+    "q": "In Europa (SERA), salvo diversa assegnazione, un volo VFR imposta il transponder sul codice:",
+    "o": [
+      "7700",
+      "7000",
+      "1200",
+      "2000"
+    ],
+    "a": 1,
+    "e": "7000 è il codice di conspicuità VFR in Europa; il 1200 è quello usato negli Stati Uniti."
+  },
+  {
+    "id": "air-law-019",
+    "q": "Di giorno, un aereo intercettore si porta davanti e a sinistra del tuo aereo, dondola le ali e poi vira lentamente a sinistra. Il segnale significa:",
+    "o": [
+      "Siete stati intercettati, seguitemi",
+      "Sintonizzatevi su 121,5 MHz",
+      "Potete proseguire",
+      "Atterrate immediatamente su questo aeroporto"
+    ],
+    "a": 0,
+    "e": "Dondolare le ali e virare dolcemente vuol dire seguimi; tu rispondi dondolando le ali e lo segui."
+  },
+  {
+    "id": "air-law-020",
+    "q": "L'aereo intercettore si allontana bruscamente con una virata in salita di 90° o più, senza tagliare la tua traiettoria. Il segnale significa:",
+    "o": [
+      "Avete violato uno spazio aereo vietato, scendete",
+      "Atterrate su questo aeroporto",
+      "Seguitemi",
+      "Potete proseguire"
+    ],
+    "a": 3,
+    "e": "La virata brusca di disimpegno senza incrociare la tua rotta significa che sei libero di proseguire."
+  },
+  {
+    "id": "air-law-021",
+    "q": "Al livello di transizione e al di sopra, l'altimetro va regolato su:",
+    "o": [
+      "1013,25 hPa, e la quota si esprime in livelli di volo",
+      "QFE, e la quota si esprime in altezze",
+      "QNH regionale, e la quota si esprime in livelli di volo",
+      "QNH, e la quota si esprime in altitudini"
+    ],
+    "a": 0,
+    "e": "Sopra la transizione tutti usano la regolazione standard 1013,25 hPa e si vola per livelli di volo."
+  },
+  {
+    "id": "air-law-022",
+    "q": "In salita, il passaggio dal QNH alla regolazione standard 1013,25 hPa si effettua:",
+    "o": [
+      "A metà dello strato di transizione",
+      "Al passaggio dell'altitudine di transizione",
+      "Al raggiungimento di 3000 ft AGL",
+      "Al passaggio del livello di transizione"
+    ],
+    "a": 1,
+    "e": "Salendo si cambia all'altitudine di transizione; scendendo si rimette il QNH al livello di transizione."
+  },
+  {
+    "id": "air-law-023",
+    "q": "Un volo VFR in crociera sopra 3000 ft dal suolo, con rotta magnetica 090°, deve scegliere fra questi il livello:",
+    "o": [
+      "FL60",
+      "FL65",
+      "FL55",
+      "FL50"
+    ],
+    "a": 2,
+    "e": "Con rotte magnetiche da 000° a 179° il VFR usa migliaia dispari più 500 ft: FL35, FL55, FL75…"
+  },
+  {
+    "id": "air-law-024",
+    "q": "Sopra centri abitati, salvo decollo e atterraggio, un volo VFR non deve volare a meno di:",
+    "o": [
+      "1000 ft sopra il terreno entro 150 m dall'aeromobile",
+      "1500 ft sopra l'ostacolo più alto entro 1 km dall'aeromobile",
+      "500 ft sopra il terreno",
+      "1000 ft sopra l'ostacolo più alto entro 600 m dall'aeromobile"
+    ],
+    "a": 3,
+    "e": "Su città e assembramenti di persone servono 300 m (1000 ft) sopra l'ostacolo più alto in un raggio di 600 m."
+  },
+  {
+    "id": "air-law-025",
+    "q": "L'età minima per ottenere la licenza PPL(A) è:",
+    "o": [
+      "18 anni",
+      "17 anni",
+      "21 anni",
+      "16 anni"
+    ],
+    "a": 1,
+    "e": "La PPL(A) si può ottenere a 17 anni; il primo volo da solista è possibile già a 16."
+  },
+  {
+    "id": "air-law-026",
+    "q": "L'esperienza minima di volo richiesta per la PPL(A) è di:",
+    "o": [
+      "45 ore",
+      "50 ore",
+      "35 ore",
+      "40 ore"
+    ],
+    "a": 0,
+    "e": "Servono almeno 45 ore di volo, di cui 25 a doppio comando e 10 da solista supervisionato."
+  },
+  {
+    "id": "air-law-027",
+    "q": "Per trasportare passeggeri come pilota in comando, il pilota deve aver effettuato:",
+    "o": [
+      "5 decolli, avvicinamenti e atterraggi negli ultimi 90 giorni",
+      "3 decolli, avvicinamenti e atterraggi negli ultimi 30 giorni",
+      "3 decolli, avvicinamenti e atterraggi negli ultimi 90 giorni",
+      "1 decollo, avvicinamento e atterraggio negli ultimi 60 giorni"
+    ],
+    "a": 2,
+    "e": "È la recency: 3 decolli, avvicinamenti e atterraggi negli ultimi 90 giorni sulla stessa classe o tipo."
+  },
+  {
+    "id": "air-law-028",
+    "q": "L'abilitazione per classe SEP (land) ha validità di:",
+    "o": [
+      "36 mesi",
+      "60 mesi",
+      "12 mesi",
+      "24 mesi"
+    ],
+    "a": 3,
+    "e": "La SEP vale 24 mesi e si rinnova per esperienza o con un controllo di professionalità."
+  },
+  {
+    "id": "air-law-029",
+    "q": "Per rinnovare per esperienza l'abilitazione SEP, nei 12 mesi prima della scadenza servono almeno:",
+    "o": [
+      "12 ore da PIC sulla classe e un controllo di professionalità con esaminatore",
+      "12 ore sulla classe (di cui 6 da PIC), 12 decolli, 12 atterraggi e un volo di addestramento di 1 ora con istruttore",
+      "6 ore sulla classe, 6 decolli e 6 atterraggi, senza voli con istruttore",
+      "24 ore sulla classe, 24 decolli e 24 atterraggi"
+    ],
+    "a": 1,
+    "e": "Il rinnovo per esperienza richiede 12 h (6 da PIC), 12 decolli e atterraggi e 1 h di volo con un istruttore."
+  },
+  {
+    "id": "air-law-030",
+    "q": "Per un pilota sotto i 40 anni, il certificato medico di classe 2 è valido:",
+    "o": [
+      "36 mesi",
+      "12 mesi",
+      "60 mesi",
+      "24 mesi"
+    ],
+    "a": 2,
+    "e": "Part-MED: la classe 2 vale 60 mesi fino ai 40 anni, poi 24 mesi fino ai 50 e 12 mesi dopo i 50."
+  },
+  {
+    "id": "air-law-031",
+    "q": "Un titolare di PPL(A) può condividere le spese di un volo privato?",
+    "o": [
+      "Sì, con al massimo 6 persone a bordo pilota compreso, dividendo i costi diretti e pagandone una parte anche lui",
+      "Sì, senza limiti di persone, purché i passeggeri paghino tutto",
+      "No, qualsiasi divisione dei costi è vietata",
+      "Sì, ma solo se il pilota riceve un compenso per il suo tempo"
+    ],
+    "a": 0,
+    "e": "Il cost-sharing è ammesso fino a 6 persone a bordo; il pilota partecipa alle spese e non guadagna nulla."
+  },
+  {
+    "id": "air-law-032",
+    "q": "Secondo la Convenzione di Chicago, quale di questi documenti deve essere a bordo di un aeromobile in volo internazionale?",
+    "o": [
+      "Il contratto di locazione dell'hangar",
+      "Il manuale di revisione del motore",
+      "La fattura d'acquisto dell'aeromobile",
+      "Il certificato di immatricolazione"
+    ],
+    "a": 3,
+    "e": "L'art. 29 elenca tra i documenti di bordo il certificato di immatricolazione e quello di navigabilità."
+  },
+  {
+    "id": "air-law-033",
+    "q": "In classe E, per un volo VFR:",
+    "o": [
+      "Serve autorizzazione ATC ed è separato da tutti gli altri voli, IFR e VFR",
+      "Serve autorizzazione ATC ed è separato dai voli IFR",
+      "Il volo VFR è vietato",
+      "Non serve autorizzazione ATC e non è prevista separazione"
+    ],
+    "a": 3,
+    "e": "In classe E il controllo vale per gli IFR; i VFR non hanno bisogno di autorizzazione e ricevono al massimo informazioni di traffico."
+  },
+  {
+    "id": "air-law-034",
+    "q": "In classe D, un volo VFR:",
+    "o": [
+      "Ha bisogno di autorizzazione ed è separato dai voli IFR",
+      "Ha bisogno di autorizzazione ATC e riceve informazioni sul traffico, ma non è separato",
+      "Ha bisogno di autorizzazione ed è separato da tutti gli altri voli",
+      "Non ha bisogno di autorizzazione e non riceve alcun servizio"
+    ],
+    "a": 1,
+    "e": "In D tutti i voli sono autorizzati, ma i VFR ricevono solo informazioni di traffico; la separazione VFR-IFR esiste in classe C."
+  },
+  {
+    "id": "air-law-035",
+    "q": "I servizi del traffico aereo (ATS) comprendono:",
+    "o": [
+      "Controllo del traffico aereo, servizio informazioni volo e servizio di allarme",
+      "Solo il controllo del traffico aereo",
+      "Controllo del traffico aereo, servizio meteorologico e servizio di ricerca e soccorso",
+      "Servizio informazioni volo, NOTAM e servizio antincendio"
+    ],
+    "a": 0,
+    "e": "L'Annesso 11 definisce tre servizi ATS: controllo, informazioni volo e allarme."
+  },
+  {
+    "id": "air-law-036",
+    "q": "Quale fase di emergenza corrisponde alla fase di pericolo (distress)?",
+    "o": [
+      "MAYDAY",
+      "INCERFA",
+      "DETRESFA",
+      "ALERFA"
+    ],
+    "a": 2,
+    "e": "Le fasi sono INCERFA (incertezza), ALERFA (allarme) e DETRESFA (pericolo). MAYDAY è una chiamata radio, non una fase."
+  },
+  {
+    "id": "air-law-037",
+    "q": "Nei segnali visivi terra-aria di ricerca e soccorso, una grande 'V' disegnata al suolo significa:",
+    "o": [
+      "No",
+      "Abbiamo bisogno di assistenza",
+      "Abbiamo bisogno di assistenza medica",
+      "Procediamo in questa direzione"
+    ],
+    "a": 1,
+    "e": "V = serve assistenza, X = serve assistenza medica, Y = sì, N = no, freccia = direzione di marcia."
+  },
+  {
+    "id": "air-law-038",
+    "q": "Una pista designata '27' è orientata approssimativamente su:",
+    "o": [
+      "027° veri",
+      "270° veri",
+      "027° magnetici",
+      "270° magnetici"
+    ],
+    "a": 3,
+    "e": "Il numero di pista è la prua magnetica divisa per dieci e arrotondata."
+  },
+  {
+    "id": "air-law-039",
+    "q": "Le luci di bordo delle vie di rullaggio sono:",
+    "o": [
+      "Blu",
+      "Gialle",
+      "Verdi",
+      "Bianche"
+    ],
+    "a": 0,
+    "e": "Bordo taxiway blu, asse taxiway verde, bordo pista bianco."
+  },
+  {
+    "id": "air-law-040",
+    "q": "In avvicinamento vedi il PAPI con due luci bianche e due rosse. Significa che:",
+    "o": [
+      "Sei leggermente basso",
+      "Sei troppo basso",
+      "Sei sul sentiero di discesa corretto",
+      "Sei troppo alto"
+    ],
+    "a": 2,
+    "e": "Due bianche e due rosse indicano il sentiero giusto; quattro rosse vuol dire troppo basso."
+  },
+  {
+    "id": "air-law-041",
+    "q": "Nell'area segnali, un quadrato rosso con due diagonali gialle (croce) significa:",
+    "o": [
+      "Usare solo piste e vie di rullaggio pavimentate",
+      "Atterraggi vietati, e il divieto può prolungarsi",
+      "Area di manovra in cattivo stato, atterrare con cautela",
+      "Attività di alianti in corso"
+    ],
+    "a": 1,
+    "e": "Con una sola diagonale gialla è richiesta cautela; con la croce gialla l'atterraggio è vietato."
+  },
+  {
+    "id": "air-law-042",
+    "q": "Il ciclo AIRAC, con cui si aggiornano le informazioni aeronautiche, dura:",
+    "o": [
+      "56 giorni",
+      "30 giorni",
+      "28 giorni",
+      "14 giorni"
+    ],
+    "a": 2,
+    "e": "Le modifiche AIRAC entrano in vigore a date comuni in tutto il mondo, ogni 28 giorni."
+  },
+  {
+    "id": "air-law-043",
+    "q": "Secondo l'Annesso 13, lo scopo di un'inchiesta su un incidente aereo è:",
+    "o": [
+      "Prevenire futuri incidenti, senza attribuire colpe o responsabilità",
+      "Decidere la sospensione delle licenze dei piloti",
+      "Stabilire le responsabilità penali e civili di tutte le persone coinvolte",
+      "Determinare i risarcimenti assicurativi"
+    ],
+    "a": 0,
+    "e": "L'inchiesta tecnica serve solo alla prevenzione; colpe e responsabilità sono materia di altre procedure."
+  },
+  {
+    "id": "air-law-044",
+    "q": "In Italia, l'ente che svolge le inchieste di sicurezza sugli incidenti aerei è:",
+    "o": [
+      "ENAV",
+      "Aeronautica Militare",
+      "ENAC",
+      "ANSV"
+    ],
+    "a": 3,
+    "e": "L'Agenzia Nazionale per la Sicurezza del Volo (ANSV) è l'autorità investigativa; ENAC regola e ENAV fornisce i servizi ATS."
+  },
+  {
+    "id": "air-law-045",
+    "q": "In volo, un razzo rosso lanciato dalla torre significa:",
+    "o": [
+      "Autorizzato ad atterrare",
+      "Abbassare il carrello",
+      "Indipendentemente da istruzioni precedenti, per il momento non atterrare",
+      "Atterrare immediatamente"
+    ],
+    "a": 2,
+    "e": "Un artificio pirotecnico rosso ha lo stesso valore di un ordine di non atterrare, anche se prima eri autorizzato."
+  }
+]
