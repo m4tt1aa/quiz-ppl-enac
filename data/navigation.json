@@ -1,0 +1,482 @@
+[
+ {
+  "id": "navigation-001",
+  "q": "Quanto vale, lungo un meridiano, un primo d'arco di latitudine?",
+  "o": [
+   "1 chilometro",
+   "1 miglio nautico",
+   "1 miglio terrestre",
+   "60 miglia nautiche"
+  ],
+  "a": 1,
+  "e": "Un grado di latitudine vale 60 NM, quindi un primo (1/60 di grado) vale 1 NM."
+ },
+ {
+  "id": "navigation-002",
+  "q": "Due punti sullo stesso meridiano si trovano a 44°00'N e 46°30'N. Quanto distano?",
+  "o": [
+   "90 NM",
+   "150 NM",
+   "180 NM",
+   "250 NM"
+  ],
+  "a": 1,
+  "e": "Differenza di latitudine 2°30' = 150 primi; un primo vale 1 NM, quindi 150 NM."
+ },
+ {
+  "id": "navigation-003",
+  "q": "A 60°N di latitudine, quanto è lungo un arco di parallelo di 10° di longitudine? (cos 60° = 0,5)",
+  "o": [
+   "300 NM",
+   "600 NM",
+   "150 NM",
+   "520 NM"
+  ],
+  "a": 0,
+  "e": "Lungo un parallelo: Δlongitudine in primi × cos(latitudine) = 600 × 0,5 = 300 NM."
+ },
+ {
+  "id": "navigation-004",
+  "q": "Che cos'è un cerchio massimo (ortodromia)?",
+  "o": [
+   "una linea che unisce i punti con uguale declinazione magnetica",
+   "un cerchio il cui piano passa per il centro della Terra",
+   "una linea che taglia tutti i meridiani con lo stesso angolo",
+   "qualsiasi parallelo di latitudine a nord dell'equatore"
+  ],
+  "a": 1,
+  "e": "Il cerchio massimo divide la Terra in due metà uguali e il suo arco è la distanza più breve tra due punti."
+ },
+ {
+  "id": "navigation-005",
+  "q": "Qual è la caratteristica della lossodromia?",
+  "o": [
+   "è sempre la distanza più breve tra due punti",
+   "passa sempre per il centro della Terra",
+   "è sempre parallela all'equatore",
+   "taglia tutti i meridiani con lo stesso angolo"
+  ],
+  "a": 3,
+  "e": "La lossodromia mantiene la stessa rotta vera rispetto ai meridiani, ma in genere non è la via più breve."
+ },
+ {
+  "id": "navigation-006",
+  "q": "Sulla carta di Mercatore, come appare una lossodromia?",
+  "o": [
+   "come una linea retta",
+   "come una curva con la concavità verso l'equatore",
+   "come una spirale verso il polo",
+   "come un arco di cerchio con centro nel polo"
+  ],
+  "a": 0,
+  "e": "Mercatore è costruita apposta perché una rotta costante (lossodromia) sia una retta."
+ },
+ {
+  "id": "navigation-007",
+  "q": "Sulla carta di Mercatore, cosa succede alla scala allontanandosi dall'equatore?",
+  "o": [
+   "diminuisce",
+   "aumenta fino a 45° e poi diminuisce",
+   "aumenta",
+   "resta costante"
+  ],
+  "a": 2,
+  "e": "I meridiani sono disegnati paralleli invece di convergere: le zone ad alta latitudine risultano sempre più ingrandite."
+ },
+ {
+  "id": "navigation-008",
+  "q": "Sulla carta conforme di Lambert, un'ortodromia è rappresentata:",
+  "o": [
+   "come una curva molto accentuata",
+   "approssimativamente come una linea retta",
+   "come una spirale",
+   "sempre come un parallelo"
+  ],
+  "a": 1,
+  "e": "Nella Lambert i cerchi massimi sono quasi rettilinei: per questo è la proiezione delle carte ICAO 1:500 000."
+ },
+ {
+  "id": "navigation-009",
+  "q": "Su una carta in scala 1:500 000, a quanti chilometri corrispondono 4 cm?",
+  "o": [
+   "200 km",
+   "50 km",
+   "2 km",
+   "20 km"
+  ],
+  "a": 3,
+  "e": "1 cm sulla carta = 500 000 cm = 5 km. Quindi 4 cm × 5 km = 20 km."
+ },
+ {
+  "id": "navigation-010",
+  "q": "Che cos'è la declinazione magnetica (variation)?",
+  "o": [
+   "l'angolo tra prua e rotta",
+   "l'angolo tra la rotta vera e il vento",
+   "l'angolo tra il nord vero e il nord magnetico",
+   "l'angolo tra il nord magnetico e il nord bussola"
+  ],
+  "a": 2,
+  "e": "La declinazione dipende dal luogo e si legge sulle carte; la differenza tra nord magnetico e nord bussola è invece la deviazione."
+ },
+ {
+  "id": "navigation-011",
+  "q": "Prua vera 090°, declinazione 5°E. Qual è la prua magnetica?",
+  "o": [
+   "090°",
+   "095°",
+   "080°",
+   "085°"
+  ],
+  "a": 3,
+  "e": "Declinazione est si sottrae passando da vero a magnetico: 090 − 5 = 085°."
+ },
+ {
+  "id": "navigation-012",
+  "q": "Prua vera 200°, declinazione 3°W. Qual è la prua magnetica?",
+  "o": [
+   "200°",
+   "203°",
+   "206°",
+   "197°"
+  ],
+  "a": 1,
+  "e": "Declinazione ovest si somma passando da vero a magnetico: 200 + 3 = 203°."
+ },
+ {
+  "id": "navigation-013",
+  "q": "Prua magnetica 120°, deviazione 2°E. Qual è la prua bussola?",
+  "o": [
+   "116°",
+   "120°",
+   "122°",
+   "118°"
+  ],
+  "a": 3,
+  "e": "Deviazione est si sottrae passando da magnetico a bussola: 120 − 2 = 118°."
+ },
+ {
+  "id": "navigation-014",
+  "q": "Senza vento, rotta vera 045°, declinazione 4°W, deviazione 1°E. Quale prua bussola tieni?",
+  "o": [
+   "048°",
+   "050°",
+   "042°",
+   "040°"
+  ],
+  "a": 0,
+  "e": "Vero → magnetico: 045 + 4 (ovest si somma) = 049°. Magnetico → bussola: 049 − 1 (est si sottrae) = 048°."
+ },
+ {
+  "id": "navigation-015",
+  "q": "Come si chiamano le linee che uniscono i punti con uguale declinazione magnetica?",
+  "o": [
+   "isogone",
+   "isobare",
+   "isoterme",
+   "isoipse"
+  ],
+  "a": 0,
+  "e": "Le isogone uniscono i punti con stessa declinazione; quella con declinazione zero si chiama agonica."
+ },
+ {
+  "id": "navigation-016",
+  "q": "Che cosa causa la deviazione della bussola?",
+  "o": [
+   "la differenza tra il nord vero e il nord magnetico",
+   "il vento laterale che sposta l'aereo dalla rotta",
+   "i campi magnetici dell'aereo stesso",
+   "l'inclinazione delle linee del campo magnetico terrestre"
+  ],
+  "a": 2,
+  "e": "La deviazione dipende dall'aereo e dalla prua: si misura e si riporta sulla tabella di deviazione vicino alla bussola."
+ },
+ {
+  "id": "navigation-017",
+  "q": "Dopo 40 NM ti trovi 4 NM a destra della rotta prevista. Con la regola dell'1 su 60, qual è l'errore di rotta?",
+  "o": [
+   "6°",
+   "4°",
+   "10°",
+   "2,4°"
+  ],
+  "a": 0,
+  "e": "Errore = scostamento / distanza percorsa × 60 = 4 / 40 × 60 = 6°."
+ },
+ {
+  "id": "navigation-018",
+  "q": "Tratta di 100 NM. Dopo 40 NM sei 4 NM a destra della rotta. Di quanto correggi la prua per arrivare direttamente a destinazione?",
+  "o": [
+   "4° a sinistra",
+   "6° a sinistra",
+   "10° a sinistra",
+   "10° a destra"
+  ],
+  "a": 2,
+  "e": "Errore di rotta: 4/40 × 60 = 6°. Angolo di chiusura sui 60 NM rimanenti: 4/60 × 60 = 4°. Totale 6 + 4 = 10°, verso sinistra per tornare sulla destinazione."
+ },
+ {
+  "id": "navigation-019",
+  "q": "Con velocità al suolo 120 kt, quanto tempo serve per percorrere 50 NM?",
+  "o": [
+   "30 minuti",
+   "20 minuti",
+   "25 minuti",
+   "42 minuti"
+  ],
+  "a": 2,
+  "e": "120 kt sono 2 NM al minuto: 50 / 2 = 25 minuti."
+ },
+ {
+  "id": "navigation-020",
+  "q": "In 18 minuti percorri 36 NM. Qual è la velocità al suolo?",
+  "o": [
+   "120 kt",
+   "108 kt",
+   "100 kt",
+   "200 kt"
+  ],
+  "a": 0,
+  "e": "36 NM in 18 minuti sono 2 NM al minuto, cioè 120 NM all'ora."
+ },
+ {
+  "id": "navigation-021",
+  "q": "TAS 100 kt, vento esattamente contrario di 20 kt. Quanto tempo serve per 60 NM?",
+  "o": [
+   "30 minuti",
+   "36 minuti",
+   "60 minuti",
+   "45 minuti"
+  ],
+  "a": 3,
+  "e": "Velocità al suolo: 100 − 20 = 80 kt. Tempo: 60 / 80 = 0,75 h = 45 minuti."
+ },
+ {
+  "id": "navigation-022",
+  "q": "Con vento da destra rispetto alla rotta, per mantenere la rotta prevista la prua va tenuta:",
+  "o": [
+   "a sinistra solo se il vento è forte",
+   "esattamente sulla rotta",
+   "a sinistra della rotta",
+   "a destra della rotta"
+  ],
+  "a": 3,
+  "e": "Il vento da destra spinge l'aereo verso sinistra: si corregge puntando la prua verso il vento, cioè a destra."
+ },
+ {
+  "id": "navigation-023",
+  "q": "Nel triangolo del vento, quale vettore rappresenta il movimento dell'aereo rispetto al suolo?",
+  "o": [
+   "direzione e intensità del vento",
+   "prua magnetica e velocità indicata",
+   "rotta e velocità al suolo (TR/GS)",
+   "prua e velocità vera (HDG/TAS)"
+  ],
+  "a": 2,
+  "e": "Prua/TAS è il movimento nell'aria, il vento sposta la massa d'aria; la loro somma dà rotta e velocità al suolo."
+ },
+ {
+  "id": "navigation-024",
+  "q": "A quanti chilometri corrispondono circa 50 NM?",
+  "o": [
+   "93 km",
+   "80 km",
+   "27 km",
+   "50 km"
+  ],
+  "a": 0,
+  "e": "1 NM = 1,852 km, quindi 50 × 1,852 ≈ 93 km (80 km sarebbero miglia terrestri)."
+ },
+ {
+  "id": "navigation-025",
+  "q": "A quanti metri corrispondono circa 1500 ft?",
+  "o": [
+   "150 m",
+   "457 m",
+   "4921 m",
+   "500 m"
+  ],
+  "a": 1,
+  "e": "1 ft = 0,3048 m, quindi 1500 × 0,3048 ≈ 457 m."
+ },
+ {
+  "id": "navigation-026",
+  "q": "In Italia d'estate vige l'ora legale (UTC+2). Sono le 14:30 locali: che ore sono in UTC?",
+  "o": [
+   "12:30",
+   "16:30",
+   "13:30",
+   "14:30"
+  ],
+  "a": 0,
+  "e": "Con UTC+2 si tolgono 2 ore all'ora locale: 14:30 − 2 = 12:30 UTC."
+ },
+ {
+  "id": "navigation-027",
+  "q": "Quale differenza di longitudine corrisponde a un'ora di tempo?",
+  "o": [
+   "15°",
+   "1°",
+   "30°",
+   "24°"
+  ],
+  "a": 0,
+  "e": "La Terra ruota 360° in 24 ore: 360 / 24 = 15° per ora."
+ },
+ {
+  "id": "navigation-028",
+  "q": "Che cosa rappresenta il radiale 090 di un VOR?",
+  "o": [
+   "la linea che porta alla stazione volando con prua 090°",
+   "la linea che parte dalla stazione in direzione 090° magnetici",
+   "la direzione del nord vero rispetto alla stazione",
+   "la linea che parte dalla stazione in direzione 090° veri"
+  ],
+  "a": 1,
+  "e": "I radiali sono riferiti al nord magnetico e si contano sempre in uscita dalla stazione."
+ },
+ {
+  "id": "navigation-029",
+  "q": "Ti trovi sul radiale 270 di un VOR. Quale QDM devi seguire per andare verso la stazione?",
+  "o": [
+   "360°",
+   "270°",
+   "180°",
+   "090°"
+  ],
+  "a": 3,
+  "e": "Sul radiale 270 sei a ovest della stazione: per raggiungerla devi andare verso est, QDM 090°."
+ },
+ {
+  "id": "navigation-030",
+  "q": "Il QDM verso una stazione è 150°. Qual è il QDR?",
+  "o": [
+   "210°",
+   "150°",
+   "330°",
+   "060°"
+  ],
+  "a": 2,
+  "e": "QDR e QDM differiscono di 180°: 150 + 180 = 330°."
+ },
+ {
+  "id": "navigation-031",
+  "q": "Sul VOR selezioni 060 con l'OBS, compare la bandierina TO e l'ago è centrato. Su quale radiale ti trovi?",
+  "o": [
+   "240",
+   "330",
+   "150",
+   "060"
+  ],
+  "a": 0,
+  "e": "Con TO e 060 centrato, volando 060° vai verso la stazione: quindi sei sul radiale opposto, 240."
+ },
+ {
+  "id": "navigation-032",
+  "q": "Prua magnetica 040°, rilevamento relativo ADF 030°. Qual è il QDM verso l'NDB?",
+  "o": [
+   "010°",
+   "030°",
+   "250°",
+   "070°"
+  ],
+  "a": 3,
+  "e": "QDM = prua magnetica + rilevamento relativo = 040 + 030 = 070°."
+ },
+ {
+  "id": "navigation-033",
+  "q": "Prua magnetica 100°, rilevamento relativo ADF 270°. Qual è il QDM verso l'NDB?",
+  "o": [
+   "270°",
+   "010°",
+   "170°",
+   "190°"
+  ],
+  "a": 1,
+  "e": "QDM = 100 + 270 = 370 → 370 − 360 = 010°."
+ },
+ {
+  "id": "navigation-034",
+  "q": "In quale banda di frequenze opera il VOR?",
+  "o": [
+   "UHF, tra 960 e 1215 MHz",
+   "HF, tra 3 e 30 MHz",
+   "LF/MF, tra 190 e 1750 kHz",
+   "VHF, tra 108 e 117,975 MHz"
+  ],
+  "a": 3,
+  "e": "Il VOR usa la VHF; la banda LF/MF è quella degli NDB e la UHF 960–1215 MHz quella del DME."
+ },
+ {
+  "id": "navigation-035",
+  "q": "Voli esattamente sopra una stazione DME a 6000 ft. Cosa indica circa il DME?",
+  "o": [
+   "0 NM",
+   "1 NM",
+   "0,5 NM",
+   "6 NM"
+  ],
+  "a": 1,
+  "e": "Il DME misura la distanza obliqua: sopra la stazione è uguale alla quota, e 6000 ft sono circa 1 NM."
+ },
+ {
+  "id": "navigation-036",
+  "q": "Quanti satelliti servono come minimo a un ricevitore GNSS per una posizione tridimensionale?",
+  "o": [
+   "6",
+   "2",
+   "3",
+   "4"
+  ],
+  "a": 3,
+  "e": "Servono tre misure per latitudine, longitudine e quota, più una quarta per correggere l'errore dell'orologio del ricevitore."
+ },
+ {
+  "id": "navigation-037",
+  "q": "Cosa fa la funzione RAIM di un ricevitore GPS?",
+  "o": [
+   "corregge in automatico la declinazione magnetica",
+   "controlla l'integrità della posizione calcolata",
+   "calcola il consumo di carburante sulla rotta attiva",
+   "aumenta la potenza del segnale ricevuto dai satelliti"
+  ],
+  "a": 1,
+  "e": "RAIM confronta le misure di più satelliti: se trova incongruenze avvisa il pilota che la posizione non è attendibile."
+ },
+ {
+  "id": "navigation-038",
+  "q": "Che cos'è la navigazione stimata (dead reckoning)?",
+  "o": [
+   "seguire un radiale VOR fino alla stazione",
+   "determinare la posizione solo con il ricevitore GPS",
+   "stimare la posizione da prua, velocità, vento e tempo",
+   "seguire riferimenti visivi al suolo senza fare calcoli"
+  ],
+  "a": 2,
+  "e": "Dalla posizione di partenza si stima dove si è usando prua, velocità e tempo, corretti per il vento."
+ },
+ {
+  "id": "navigation-039",
+  "q": "Nella navigazione a vista, quali punti di riferimento sono più affidabili?",
+  "o": [
+   "boschi e campi coltivati di forma regolare",
+   "singoli alberi, tralicci e casolari sparsi",
+   "laghi, coste e incroci ferroviari",
+   "piccoli edifici isolati e strade di campagna"
+  ],
+  "a": 2,
+  "e": "I riferimenti più utili si vedono da lontano e non si confondono con altri simili."
+ },
+ {
+  "id": "navigation-040",
+  "q": "Sulle carte aeronautiche, cosa uniscono le isoipse (curve di livello)?",
+  "o": [
+   "punti con la stessa pressione",
+   "punti con la stessa declinazione magnetica",
+   "punti con la stessa altitudine del terreno",
+   "punti con la stessa temperatura"
+  ],
+  "a": 2,
+  "e": "Le isoipse descrivono il rilievo: più sono vicine tra loro, più il terreno è ripido."
+ }
+]

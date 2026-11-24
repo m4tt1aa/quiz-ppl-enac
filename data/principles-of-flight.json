@@ -1,0 +1,422 @@
+[
+  {
+    "id": "principles-of-flight-001",
+    "q": "Secondo il teorema di Bernoulli, in un flusso stazionario, se la velocità dell'aria aumenta, la pressione statica:",
+    "o": [
+      "Aumenta",
+      "Resta invariata",
+      "Diminuisce",
+      "Diventa uguale alla pressione dinamica"
+    ],
+    "a": 2,
+    "e": "Pressione statica più pressione dinamica restano costanti: se la velocità sale, la pressione statica scende."
+  },
+  {
+    "id": "principles-of-flight-002",
+    "q": "A parità di angolo d'attacco e di densità, se la velocità raddoppia, la portanza:",
+    "o": [
+      "Diventa quattro volte maggiore",
+      "Raddoppia",
+      "Resta uguale",
+      "Si dimezza"
+    ],
+    "a": 0,
+    "e": "La portanza dipende dal quadrato della velocità (L = ½ρV²S·CL): 2² = 4."
+  },
+  {
+    "id": "principles-of-flight-003",
+    "q": "Che cos'è l'angolo d'attacco?",
+    "o": [
+      "L'angolo tra la corda alare e l'orizzonte",
+      "L'angolo tra l'asse longitudinale e l'orizzonte",
+      "L'angolo tra l'ala e la fusoliera",
+      "L'angolo tra la corda alare e la direzione del vento relativo"
+    ],
+    "a": 3,
+    "e": "L'angolo d'attacco si misura rispetto al flusso d'aria che investe l'ala, non rispetto all'orizzonte."
+  },
+  {
+    "id": "principles-of-flight-004",
+    "q": "Lo stallo si verifica quando:",
+    "o": [
+      "La velocità scende sotto un valore fisso, qualunque sia l'assetto",
+      "Si supera l'angolo d'attacco critico",
+      "Il motore perde potenza",
+      "L'assetto supera i 20° a cabrare"
+    ],
+    "a": 1,
+    "e": "Si stalla per angolo d'attacco, non per velocità: si può stallare a qualsiasi velocità e assetto."
+  },
+  {
+    "id": "principles-of-flight-005",
+    "q": "In una virata livellata e coordinata con 60° di inclinazione, il fattore di carico è:",
+    "o": [
+      "1,41",
+      "2",
+      "1,15",
+      "3"
+    ],
+    "a": 1,
+    "e": "n = 1/cos(60°) = 1/0,5 = 2."
+  },
+  {
+    "id": "principles-of-flight-006",
+    "q": "In una virata livellata con 45° di inclinazione, il fattore di carico è circa:",
+    "o": [
+      "2",
+      "1,15",
+      "1",
+      "1,41"
+    ],
+    "a": 3,
+    "e": "n = 1/cos(45°) ≈ 1/0,707 ≈ 1,41."
+  },
+  {
+    "id": "principles-of-flight-007",
+    "q": "Un aereo ha velocità di stallo di 50 kt in volo livellato. Qual è circa la velocità di stallo in virata livellata a 60° di inclinazione?",
+    "o": [
+      "71 kt",
+      "50 kt",
+      "100 kt",
+      "60 kt"
+    ],
+    "a": 0,
+    "e": "La velocità di stallo cresce con la radice del fattore di carico: 50 × √2 ≈ 71 kt."
+  },
+  {
+    "id": "principles-of-flight-008",
+    "q": "Come varia la resistenza indotta all'aumentare della velocità in volo livellato?",
+    "o": [
+      "Aumenta",
+      "Resta costante",
+      "Diminuisce",
+      "Aumenta con il quadrato della velocità"
+    ],
+    "a": 2,
+    "e": "La resistenza indotta è massima a bassa velocità e alto angolo d'attacco, e cala con l'aumentare della velocità."
+  },
+  {
+    "id": "principles-of-flight-009",
+    "q": "Come varia la resistenza parassita all'aumentare della velocità?",
+    "o": [
+      "Diminuisce",
+      "Resta costante",
+      "Si annulla oltre la velocità di crociera",
+      "Aumenta"
+    ],
+    "a": 3,
+    "e": "La resistenza parassita cresce con il quadrato della velocità."
+  },
+  {
+    "id": "principles-of-flight-010",
+    "q": "La resistenza totale è minima alla velocità in cui:",
+    "o": [
+      "La resistenza indotta è nulla",
+      "La resistenza parassita è massima",
+      "La resistenza indotta è uguale alla resistenza parassita",
+      "Si raggiunge la velocità massima di crociera"
+    ],
+    "a": 2,
+    "e": "Le due curve si incrociano nel punto di resistenza minima, che coincide con la massima efficienza (L/D)."
+  },
+  {
+    "id": "principles-of-flight-011",
+    "q": "A motore spento, con quale velocità si ottiene la massima distanza di planata?",
+    "o": [
+      "La velocità di stallo aumentata del 5%",
+      "La velocità di massima efficienza (L/D massimo)",
+      "La velocità massima in aria turbolenta (Vno)",
+      "La velocità di manovra (Va)"
+    ],
+    "a": 1,
+    "e": "La planata più lunga si ottiene con il miglior rapporto portanza/resistenza."
+  },
+  {
+    "id": "principles-of-flight-012",
+    "q": "Un aereo con efficienza 10 plana da 6000 ft sopra il terreno, senza vento. Quale distanza percorre circa? (1 NM ≈ 6076 ft)",
+    "o": [
+      "Circa 10 NM",
+      "Circa 6 NM",
+      "Circa 60 NM",
+      "Circa 1 NM"
+    ],
+    "a": 0,
+    "e": "Con efficienza 10 percorri 10 × 6000 = 60.000 ft, cioè circa 10 NM."
+  },
+  {
+    "id": "principles-of-flight-013",
+    "q": "Qual è l'effetto principale dell'estensione dei flap di curvatura?",
+    "o": [
+      "Aumentano il CL massimo e riducono la velocità di stallo",
+      "Riducono la resistenza e aumentano la velocità di crociera",
+      "Aumentano l'angolo d'attacco critico",
+      "Migliorano la stabilità direzionale"
+    ],
+    "a": 0,
+    "e": "I flap aumentano la curvatura dell'ala: più portanza disponibile (e più resistenza), quindi una velocità di stallo più bassa."
+  },
+  {
+    "id": "principles-of-flight-014",
+    "q": "A cosa servono gli slat sul bordo d'attacco?",
+    "o": [
+      "Riducono la resistenza indotta in crociera",
+      "Ritardano la separazione del flusso, permettendo un angolo d'attacco critico più alto",
+      "Sostituiscono gli alettoni a bassa velocità",
+      "Aumentano la stabilità longitudinale"
+    ],
+    "a": 1,
+    "e": "Lo slat crea una fessura che energizza lo strato limite, così il flusso resta attaccato anche ad angoli maggiori."
+  },
+  {
+    "id": "principles-of-flight-015",
+    "q": "A parità di superficie alare, un allungamento alare maggiore comporta:",
+    "o": [
+      "Maggiore resistenza indotta",
+      "Velocità di stallo più alta",
+      "Minore resistenza indotta",
+      "Minore stabilità laterale"
+    ],
+    "a": 2,
+    "e": "Ali lunghe e strette formano vortici d'estremità più deboli, quindi meno resistenza indotta."
+  },
+  {
+    "id": "principles-of-flight-016",
+    "q": "Come si formano i vortici d'estremità alare?",
+    "o": [
+      "L'aria passa da sopra l'ala a sotto attorno all'estremità",
+      "Dall'elica che fa ruotare il flusso",
+      "Dalla separazione del flusso sul bordo d'uscita durante lo stallo",
+      "L'aria passa dalla zona di alta pressione sotto l'ala a quella di bassa pressione sopra, girando attorno all'estremità"
+    ],
+    "a": 3,
+    "e": "La differenza di pressione tra ventre e dorso spinge l'aria a \"scavalcare\" l'estremità alare, creando il vortice."
+  },
+  {
+    "id": "principles-of-flight-017",
+    "q": "Che cosa succede quando l'aereo vola vicino al suolo (effetto suolo)?",
+    "o": [
+      "La resistenza indotta aumenta e l'aereo tende ad affondare",
+      "La resistenza indotta diminuisce e l'aereo tende a \"galleggiare\"",
+      "La velocità di stallo aumenta molto",
+      "Gli alettoni perdono efficacia"
+    ],
+    "a": 1,
+    "e": "Il suolo limita i vortici e il downwash, quindi la resistenza indotta cala: in richiamata l'aereo tende a non toccare terra."
+  },
+  {
+    "id": "principles-of-flight-018",
+    "q": "Un baricentro oltre il limite posteriore comporta:",
+    "o": [
+      "Ridotta stabilità longitudinale e difficoltà a uscire da stallo e vite",
+      "Maggiore stabilità e comandi più pesanti",
+      "Velocità di stallo più alta",
+      "Nessun effetto rilevante in volo"
+    ],
+    "a": 0,
+    "e": "Con il baricentro troppo indietro l'aereo diventa poco stabile o instabile in beccheggio, e la rimessa può diventare impossibile."
+  },
+  {
+    "id": "principles-of-flight-019",
+    "q": "Un baricentro spostato in avanti, entro i limiti, comporta:",
+    "o": [
+      "Minore stabilità e velocità di stallo più bassa",
+      "Instabilità in beccheggio",
+      "Minore forza richiesta sull'equilibratore in richiamata",
+      "Maggiore stabilità longitudinale e velocità di stallo leggermente più alta"
+    ],
+    "a": 3,
+    "e": "Il piano di coda deve spingere di più verso il basso, il che aggiunge carico all'ala: lo stallo arriva a una velocità un po' più alta."
+  },
+  {
+    "id": "principles-of-flight-020",
+    "q": "Quale superficie di comando controlla il movimento attorno all'asse trasversale (beccheggio)?",
+    "o": [
+      "Gli alettoni",
+      "Il timone di direzione",
+      "L'equilibratore",
+      "I flap"
+    ],
+    "a": 2,
+    "e": "Il beccheggio (muso su e giù) si controlla con l'equilibratore."
+  },
+  {
+    "id": "principles-of-flight-021",
+    "q": "Quale superficie di comando controlla il movimento attorno all'asse longitudinale (rollio)?",
+    "o": [
+      "L'equilibratore",
+      "Il timone di direzione",
+      "Gli alettoni",
+      "Il trim"
+    ],
+    "a": 2,
+    "e": "Gli alettoni si muovono in modo opposto e fanno rollare l'aereo."
+  },
+  {
+    "id": "principles-of-flight-022",
+    "q": "Quale caratteristica di progetto contribuisce principalmente alla stabilità laterale?",
+    "o": [
+      "Il piano di deriva",
+      "Lo stabilizzatore orizzontale",
+      "L'allungamento della fusoliera",
+      "Il diedro alare"
+    ],
+    "a": 3,
+    "e": "Con il diedro, quando l'aereo scivola d'ala, la semiala bassa genera più portanza e l'aereo torna livellato."
+  },
+  {
+    "id": "principles-of-flight-023",
+    "q": "Quale elemento assicura principalmente la stabilità direzionale?",
+    "o": [
+      "Il piano verticale di deriva",
+      "Il diedro alare",
+      "Lo stabilizzatore orizzontale",
+      "I flap"
+    ],
+    "a": 0,
+    "e": "La deriva funziona come la coda di una banderuola: riallinea il muso al vento relativo."
+  },
+  {
+    "id": "principles-of-flight-024",
+    "q": "Iniziando una virata a destra con i soli alettoni, l'imbardata inversa tende a portare il muso:",
+    "o": [
+      "Verso destra",
+      "Verso sinistra",
+      "Verso l'alto",
+      "Verso il basso"
+    ],
+    "a": 1,
+    "e": "L'alettone abbassato (ala sinistra) produce più resistenza e tira il muso dalla parte opposta alla virata. Si corregge con il timone."
+  },
+  {
+    "id": "principles-of-flight-025",
+    "q": "Per mantenere l'equilibratore deflesso verso l'alto, l'aletta di trim si deflette:",
+    "o": [
+      "Verso l'alto",
+      "Resta allineata all'equilibratore",
+      "Verso il basso",
+      "Alternativamente su e giù"
+    ],
+    "a": 2,
+    "e": "L'aletta di trim si muove al contrario della superficie principale e la tiene in posizione con la forza aerodinamica."
+  },
+  {
+    "id": "principles-of-flight-026",
+    "q": "All'aumentare del peso dell'aereo, la velocità di stallo:",
+    "o": [
+      "Aumenta",
+      "Diminuisce",
+      "Resta invariata",
+      "Varia solo in virata"
+    ],
+    "a": 0,
+    "e": "Più peso richiede più portanza, quindi lo stesso angolo critico viene raggiunto a una velocità più alta."
+  },
+  {
+    "id": "principles-of-flight-027",
+    "q": "In una vite sviluppata:",
+    "o": [
+      "Nessuna semiala è stallata",
+      "Solo la semiala esterna è stallata",
+      "L'aereo è in picchiata a velocità elevata con le ali non stallate",
+      "Entrambe le semiali sono stallate, una più dell'altra"
+    ],
+    "a": 3,
+    "e": "La vite è un'autorotazione: entrambe le ali sono stallate, ma quella interna lo è di più."
+  },
+  {
+    "id": "principles-of-flight-028",
+    "q": "Sull'anemometro, cosa indica la linea rossa?",
+    "o": [
+      "La velocità di stallo con flap estesi",
+      "La velocità da non superare mai (Vne)",
+      "La velocità massima con flap estesi",
+      "La velocità di manovra"
+    ],
+    "a": 1,
+    "e": "La linea rossa è la Vne, il limite assoluto da non superare in nessun caso."
+  },
+  {
+    "id": "principles-of-flight-029",
+    "q": "Sull'anemometro, il limite superiore dell'arco bianco indica:",
+    "o": [
+      "La velocità di stallo in configurazione pulita",
+      "La velocità massima con flap estesi (Vfe)",
+      "La velocità massima strutturale di crociera",
+      "La velocità da non superare mai"
+    ],
+    "a": 1,
+    "e": "L'arco bianco è il campo d'uso dei flap. La sua estremità alta è la Vfe."
+  },
+  {
+    "id": "principles-of-flight-030",
+    "q": "Sull'anemometro, l'arco giallo indica:",
+    "o": [
+      "Il campo d'uso dei flap",
+      "Il normale campo operativo",
+      "La zona di stallo",
+      "Un campo di velocità da usare solo in aria calma, con cautela"
+    ],
+    "a": 3,
+    "e": "L'arco giallo va da Vno a Vne: lì ci si vola solo in aria calma, perché una raffica potrebbe danneggiare la struttura."
+  },
+  {
+    "id": "principles-of-flight-031",
+    "q": "Con un peso inferiore al massimo, la velocità di manovra (Va):",
+    "o": [
+      "Diminuisce",
+      "Aumenta",
+      "Resta invariata",
+      "Coincide con la Vne"
+    ],
+    "a": 0,
+    "e": "Con meno peso l'aereo accelera di più a parità di raffica o di comando, quindi la Va da rispettare è più bassa."
+  },
+  {
+    "id": "principles-of-flight-032",
+    "q": "Perché la pala di un'elica è svergolata, cioè con un angolo di calettamento che diminuisce verso l'estremità?",
+    "o": [
+      "Per ridurre il peso dell'elica",
+      "Per aumentare il rumore e migliorare il raffreddamento",
+      "Perché la velocità di rotazione aumenta verso l'estremità, e così l'angolo d'attacco resta circa uguale lungo la pala",
+      "Per far stallare prima l'estremità della pala"
+    ],
+    "a": 2,
+    "e": "L'estremità gira più veloce della radice. Lo svergolamento compensa e mantiene un angolo d'attacco uniforme."
+  },
+  {
+    "id": "principles-of-flight-033",
+    "q": "In volo rettilineo livellato e stabilizzato, la portanza è:",
+    "o": [
+      "Maggiore del peso",
+      "Minore del peso",
+      "Uguale alla trazione",
+      "Uguale al peso"
+    ],
+    "a": 3,
+    "e": "In equilibrio la portanza bilancia il peso e la trazione bilancia la resistenza."
+  },
+  {
+    "id": "principles-of-flight-034",
+    "q": "Per un aereo a elica, salendo di quota la velocità indicata (IAS) di stallo:",
+    "o": [
+      "Aumenta molto",
+      "Diminuisce molto",
+      "Resta praticamente invariata",
+      "Si annulla"
+    ],
+    "a": 2,
+    "e": "L'anemometro misura la pressione dinamica, che è proprio quella che genera la portanza: l'IAS di stallo resta circa la stessa."
+  },
+  {
+    "id": "principles-of-flight-035",
+    "q": "Per mantenere il controllo con gli alettoni vicino allo stallo, è preferibile che lo stallo inizi:",
+    "o": [
+      "All'estremità dell'ala",
+      "Alla radice dell'ala",
+      "Contemporaneamente su tutta l'apertura",
+      "Sul piano di coda"
+    ],
+    "a": 1,
+    "e": "Se l'ala stalla prima alla radice, gli alettoni all'estremità restano efficaci e l'aereo tende meno a cadere d'ala."
+  }
+]

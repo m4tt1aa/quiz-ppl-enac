@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz PPL(A) ENAC: simulatore d'esame gratuito</title>
+<meta name="description" content="Simulatore gratuito e open source dell'esame teorico PPL(A) ENAC: simulazione completa da 120 domande, test da 20 per materia o test personalizzati, con spiegazioni.">
+<meta property="og:title" content="Quiz PPL(A) ENAC: simulatore d'esame">
+<meta property="og:description" content="Simulazione completa, test per materia o personalizzati. Gratis e open source.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d3557">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a href="./" class="brand" aria-label="Quiz PPL(A), home">
+    <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>
+    <span>Quiz PPL(A) <small>ENAC</small></span>
+  </a>
+  <span class="count" id="bankCount" aria-live="polite"></span>
+</header>
+
+<main id="app">
+  <!-- HOME -->
+  <section id="home" class="view">
+    <h1>Allenati per l'esame teorico PPL(A)</h1>
+    <p class="lead">Domande a risposta multipla sulle 9 materie del programma EASA. Gratis, senza registrazione, open source.</p>
+
+    <div class="modes">
+      <article class="mode">
+        <h2>Simulazione d'esame</h2>
+        <p>120 domande divise per materia come all'esame vero. Le risposte giuste le vedi solo alla fine. Per passare serve il 75% in ogni materia.</p>
+        <label class="check"><input type="checkbox" id="examTimer" checked> Con timer (5 h 30 min)</label>
+        <button class="btn primary" data-start="exam">Inizia la simulazione</button>
+      </article>
+
+      <article class="mode">
+        <h2>Test per materia</h2>
+        <p>20 domande su una sola materia, con la spiegazione dopo ogni risposta.</p>
+        <label class="field">Materia
+          <select id="subjectSelect"></select>
+        </label>
+        <button class="btn primary" data-start="subject">Inizia il test</button>
+      </article>
+
+      <article class="mode">
+        <h2>Test personalizzato</h2>
+        <p>Scegli le materie e quante domande vuoi.</p>
+        <fieldset class="subjects" id="customSubjects"><legend>Materie</legend></fieldset>
+        <div class="row">
+          <label class="field">Domande
+            <input type="number" id="customCount" min="5" max="500" value="40" inputmode="numeric">
+          </label>
+          <label class="check"><input type="checkbox" id="customFeedback" checked> Mostra subito la risposta</label>
+        </div>
+        <button class="btn primary" data-start="custom">Crea il test</button>
+      </article>
+
+      <article class="mode" id="reviewMode">
+        <h2>Ripassa gli errori</h2>
+        <p>Le domande che hai sbagliato nei test precedenti (salvate solo su questo dispositivo).</p>
+        <p class="muted" id="wrongCount"></p>
+        <div class="row">
+          <button class="btn primary" data-start="review">Ripassa</button>
+          <button class="btn ghost" id="clearWrong">Azzera</button>
+        </div>
+      </article>
+    </div>
+
+    <details class="info">
+      <summary>Come funziona l'esame ENAC</summary>
+      <ul>
+        <li>L'esame teorico PPL(A) lo fa ENAC, al computer, in italiano (in inglese se la scuola lo chiede). Per PPL/LAPL tutte le materie si fanno in un'unica sessione. <a href="https://www.enac.gov.it/sicurezza-aerea/certificazione-del-personale/personale-di-volo/piloti/esami-teorici-piloti/" rel="noopener" target="_blank">Fonte ENAC</a></li>
+        <li>Si supera ogni materia con almeno il <strong>75%</strong> (Reg. UE 1178/2011, FCL.025).</li>
+        <li>Le 120 domande e i tempi per materia usati qui (es. Diritto 16 domande / 45 min, Navigazione 16 / 60 min) vengono dalle AMC EASA come le applica l'autorità di Malta: <strong>ENAC non li pubblica</strong>, quindi prendili come indicativi.</li>
+        <li>Le domande di questo sito <strong>non sono quelle ufficiali</strong> (la banca dati ECQB è riservata). Sono scritte da zero sul programma EASA, più domande FAA (pubblico dominio) tradotte e filtrate. Se trovi un errore, segnalalo su GitHub.</li>
+      </ul>
+    </details>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" class="view" hidden>
+    <div class="quizbar">
+      <button class="btn ghost small" id="quitBtn">← Esci</button>
+      <span id="progressText"></span>
+      <span id="timer" class="timer" hidden></span>
+    </div>
+    <div class="progress"><div id="progressFill"></div></div>
+
+    <div class="card">
+      <p class="subject-tag" id="qSubject"></p>
+      <h2 id="qText" class="qtext" tabindex="-1"></h2>
+      <div id="options" class="options" role="group" aria-labelledby="qText"></div>
+      <div id="feedback" class="feedback" hidden aria-live="polite"></div>
+    </div>
+
+    <nav class="quiznav">
+      <button class="btn ghost" id="prevBtn">← Indietro</button>
+      <button class="btn ghost" id="flagBtn" aria-pressed="false">⚑ Segna</button>
+      <button class="btn primary" id="nextBtn">Avanti →</button>
+    </nav>
+    <div id="grid" class="grid" aria-label="Vai alla domanda"></div>
+    <button class="btn finish" id="finishBtn">Consegna il test</button>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="results" class="view" hidden>
+    <h1 id="resTitle" tabindex="-1"></h1>
+    <p class="lead" id="resLead"></p>
+    <table class="restable">
+      <thead><tr><th>Materia</th><th>Giuste</th><th>%</th><th>Esito</th></tr></thead>
+      <tbody id="resBody"></tbody>
+    </table>
+    <div class="row">
+      <button class="btn primary" id="againBtn">Rifai un test simile</button>
+      <button class="btn ghost" id="homeBtn">Torna alla home</button>
+    </div>
+    <h2 class="revhead">Revisione</h2>
+    <label class="check"><input type="checkbox" id="onlyWrong" checked> Mostra solo errori e non risposte</label>
+    <ol id="review" class="review"></ol>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Progetto open source, non affiliato a ENAC né a EASA. Le domande servono per esercitarsi: per le regole valide fa fede la normativa ufficiale.
+  <a href="https://github.com/m4tt1aa/quiz-ppl-enac" rel="noopener" target="_blank">Codice e domande su GitHub</a></p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

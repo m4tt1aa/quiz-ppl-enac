@@ -1,0 +1,542 @@
+[
+ {
+  "id": "aircraft-general-knowledge-001",
+  "q": "Qual è l'ordine corretto delle fasi in un motore a pistoni a quattro tempi?",
+  "o": [
+   "scarico, aspirazione, scoppio-espansione, compressione",
+   "aspirazione, scoppio-espansione, compressione, scarico",
+   "aspirazione, compressione, scoppio-espansione, scarico",
+   "compressione, aspirazione, scarico, scoppio-espansione"
+  ],
+  "a": 2,
+  "e": "Il pistone prima aspira la miscela, la comprime, poi la scintilla la fa bruciare spingendo il pistone, infine i gas escono dallo scarico."
+ },
+ {
+  "id": "aircraft-general-knowledge-002",
+  "q": "In un motore a quattro tempi, quanti giri compie l'albero motore per completare un ciclo?",
+  "o": [
+   "un giro",
+   "quattro giri",
+   "mezzo giro",
+   "due giri"
+  ],
+  "a": 3,
+  "e": "Ogni tempo corrisponde a mezzo giro dell'albero: quattro tempi fanno due giri completi (720°)."
+ },
+ {
+  "id": "aircraft-general-knowledge-003",
+  "q": "Perché i motori aeronautici a pistoni hanno l'accensione doppia (due magneti e due candele per cilindro)?",
+  "o": [
+   "per poter usare carburante con meno ottani del previsto",
+   "per poter avviare il motore anche con la batteria scarica",
+   "per ridurre il consumo d'olio alle alte potenze",
+   "per ridondanza e per una combustione più completa"
+  ],
+  "a": 3,
+  "e": "Se un magnete si guasta l'altro tiene acceso il motore; inoltre due fronti di fiamma bruciano la miscela in modo più rapido ed efficiente."
+ },
+ {
+  "id": "aircraft-general-knowledge-004",
+  "q": "Durante la prova magneti, selezionando un solo magnete non si nota alcun calo di giri. Cosa può indicare?",
+  "o": [
+   "che il magnete funziona in modo perfetto e regolare",
+   "che l'alternatore è in avaria e va spento",
+   "un possibile guasto alla messa a massa del magnete",
+   "che la miscela è troppo povera per la quota"
+  ],
+  "a": 2,
+  "e": "Un piccolo calo di giri è normale. Nessun calo fa pensare che il magnete non venga messo a massa, quindi potrebbe restare acceso anche con la chiave su OFF."
+ },
+ {
+  "id": "aircraft-general-knowledge-005",
+  "q": "In volo si spegne il master (batteria e alternatore). Cosa fa il motore?",
+  "o": [
+   "continua a girare ma solo con un magnete",
+   "continua a funzionare normalmente",
+   "perde circa metà della potenza disponibile",
+   "si spegne subito per mancanza di accensione"
+  ],
+  "a": 1,
+  "e": "I magneti producono da soli la corrente per le candele grazie alla rotazione del motore, senza batteria né alternatore."
+ },
+ {
+  "id": "aircraft-general-knowledge-006",
+  "q": "Salendo di quota senza regolare la miscela, la miscela diventa:",
+  "o": [
+   "più povera, perché il carburante evapora prima",
+   "più povera, perché l'aria contiene meno ossigeno",
+   "invariata, perché il carburatore compensa da solo",
+   "più ricca"
+  ],
+  "a": 3,
+  "e": "Con la quota la massa d'aria aspirata cala ma il carburante resta quasi lo stesso, quindi il rapporto si sposta verso il ricco: per questo, salendo, il pilota la impoverisce con la leva della miscela."
+ },
+ {
+  "id": "aircraft-general-knowledge-007",
+  "q": "Quale rischio comporta una miscela troppo povera ad alta potenza?",
+  "o": [
+   "temperature dei cilindri elevate e rischio di detonazione",
+   "depositi di carbonio sulle candele per eccesso di carburante",
+   "formazione di ghiaccio al carburatore",
+   "eccessiva pressione dell'olio"
+  ],
+  "a": 0,
+  "e": "Con poco carburante manca il suo effetto di raffreddamento: i cilindri si scaldano molto e la miscela può detonare."
+ },
+ {
+  "id": "aircraft-general-knowledge-008",
+  "q": "In quale situazione il rischio di ghiaccio al carburatore è più alto?",
+  "o": [
+   "aria molto secca a 25 °C in crociera",
+   "aria secca a 35 °C in salita",
+   "aria secca a −20 °C con motore a piena potenza",
+   "aria umida a circa 15 °C con motore ridotto in discesa"
+  ],
+  "a": 3,
+  "e": "Nel carburatore l'evaporazione del carburante e l'espansione dell'aria abbassano molto la temperatura: con aria umida e farfalla quasi chiusa il ghiaccio si forma facilmente anche con temperature miti."
+ },
+ {
+  "id": "aircraft-general-knowledge-009",
+  "q": "Con elica a passo fisso, qual è il primo segnale tipico di ghiaccio al carburatore?",
+  "o": [
+   "un aumento improvviso dei giri",
+   "un aumento della pressione olio",
+   "un aumento della temperatura dei gas di scarico",
+   "un calo graduale dei giri"
+  ],
+  "a": 3,
+  "e": "Il ghiaccio restringe il passaggio dell'aria: entra meno miscela e i giri calano lentamente, poi il motore può girare irregolare."
+ },
+ {
+  "id": "aircraft-general-knowledge-010",
+  "q": "Con elica a passo fisso e ghiaccio già presente, inserendo il riscaldamento carburatore di solito si osserva:",
+  "o": [
+   "nessuna variazione dei giri finché non si toglie il riscaldamento",
+   "un calo iniziale dei giri, poi una risalita",
+   "un aumento immediato e costante dei giri",
+   "un calo dei giri che resta tale finché si toglie il riscaldamento"
+  ],
+  "a": 1,
+  "e": "L'aria calda prima arricchisce la miscela e l'acqua del ghiaccio sciolto passa nel motore (calo), poi il passaggio si libera e i giri risalgono."
+ },
+ {
+  "id": "aircraft-general-knowledge-011",
+  "q": "Perché inserendo il riscaldamento carburatore i giri del motore calano?",
+  "o": [
+   "il riscaldamento chiude parzialmente la farfalla",
+   "l'aria calda è meno densa e la miscela diventa più ricca",
+   "l'aria calda fa scattare il limitatore di giri",
+   "l'aria calda raffredda il carburante"
+  ],
+  "a": 1,
+  "e": "L'aria riscaldata ha meno massa per lo stesso volume: entra meno ossigeno per lo stesso carburante e la potenza scende."
+ },
+ {
+  "id": "aircraft-general-knowledge-012",
+  "q": "Che cos'è la detonazione?",
+  "o": [
+   "l'accensione della miscela prima della scintilla a causa di punti caldi",
+   "il ritorno di fiamma nel carburatore durante l'avviamento a freddo",
+   "lo spegnimento del motore per mancanza di carburante in volo",
+   "la combustione esplosiva della miscela dopo la scintilla"
+  ],
+  "a": 3,
+  "e": "Nella detonazione la parte di miscela non ancora raggiunta dalla fiamma esplode di colpo, con forti picchi di pressione e temperatura."
+ },
+ {
+  "id": "aircraft-general-knowledge-013",
+  "q": "Che cos'è la preaccensione?",
+  "o": [
+   "l'accensione della miscela prima della scintilla",
+   "la combustione esplosiva della miscela dopo che la scintilla è scoccata",
+   "l'uso di un solo magnete durante l'avviamento del motore",
+   "l'avviamento del motore con la miscela troppo ricca e il cicchetto"
+  ],
+  "a": 0,
+  "e": "Depositi incandescenti o parti surriscaldate accendono la miscela in anticipo, prima che scocchi la scintilla."
+ },
+ {
+  "id": "aircraft-general-knowledge-014",
+  "q": "Quale di queste situazioni può causare detonazione?",
+  "o": [
+   "carburante con meno ottani del prescritto",
+   "arricchire la miscela durante la salita iniziale",
+   "usare il riscaldamento carburatore durante la discesa",
+   "ridurre la potenza e i giri in crociera"
+  ],
+  "a": 0,
+  "e": "Un carburante con meno ottani resiste meno alla compressione e al calore, quindi detona più facilmente."
+ },
+ {
+  "id": "aircraft-general-knowledge-015",
+  "q": "Di che colore è l'AVGAS 100LL?",
+  "o": [
+   "incolore",
+   "blu",
+   "verde",
+   "rosso"
+  ],
+  "a": 1,
+  "e": "L'AVGAS 100LL è colorato di blu proprio per riconoscerlo a colpo d'occhio dagli altri carburanti."
+ },
+ {
+  "id": "aircraft-general-knowledge-016",
+  "q": "Durante il controllo pre-volo il carburante campionato è incolore invece che blu. Cosa fai?",
+  "o": [
+   "aggiungi un po' di olio motore per correggerlo",
+   "non voli finché non si chiarisce che carburante è",
+   "voli ma tieni la miscela più ricca del solito",
+   "voli normalmente, perché il colore non ha importanza"
+  ],
+  "a": 1,
+  "e": "L'AVGAS 100LL è blu: un campione incolore può essere carburante per turbine, che in un motore a pistoni può causare detonazione e piantata."
+ },
+ {
+  "id": "aircraft-general-knowledge-017",
+  "q": "Durante lo spurgo dei serbatoi, dove si trova l'eventuale acqua nel carburante?",
+  "o": [
+   "solo nel carburatore",
+   "in superficie, perché è più leggera del carburante",
+   "mescolata in modo uniforme nel carburante",
+   "sul fondo, perché è più densa del carburante"
+  ],
+  "a": 3,
+  "e": "L'acqua pesa più dell'AVGAS e si deposita nei punti bassi: per questo si spurga dai drenaggi in basso."
+ },
+ {
+  "id": "aircraft-general-knowledge-018",
+  "q": "Quando si usa di solito la pompa carburante elettrica ausiliaria in un monomotore con pompa meccanica?",
+  "o": [
+   "sempre in crociera, per ridurre i consumi di carburante",
+   "solo in salita, per raffreddare il carburante e il motore",
+   "solo a motore spento, per riempire i serbatoi dal camion",
+   "in decollo e atterraggio, come riserva"
+  ],
+  "a": 3,
+  "e": "La pompa elettrica è un sistema di riserva: si accende quando un guasto della pompa meccanica sarebbe più pericoloso, cioè vicino al suolo."
+ },
+ {
+  "id": "aircraft-general-knowledge-019",
+  "q": "Oltre a lubrificare, l'olio motore:",
+  "o": [
+   "aumenta il numero di ottano del carburante",
+   "fornisce corrente ai magneti",
+   "alimenta l'impianto a depressione",
+   "aiuta a raffreddare il motore"
+  ],
+  "a": 3,
+  "e": "L'olio porta via calore dalle parti interne del motore, oltre a pulirle e a migliorare la tenuta tra pistoni e cilindri."
+ },
+ {
+  "id": "aircraft-general-knowledge-020",
+  "q": "Dopo l'avviamento la pressione dell'olio non sale entro il tempo indicato dal manuale. Cosa fai?",
+  "o": [
+   "inserisci il riscaldamento carburatore",
+   "aumenti i giri per far salire la pressione",
+   "spegni subito il motore",
+   "aspetti il decollo, salirà in volo"
+  ],
+  "a": 2,
+  "e": "Senza pressione l'olio non arriva alle parti in movimento: il motore si danneggia in poco tempo, quindi va spento subito."
+ },
+ {
+  "id": "aircraft-general-knowledge-021",
+  "q": "In un motore raffreddato ad aria, cosa aumenta la superficie che cede calore all'aria?",
+  "o": [
+   "le alette sui cilindri",
+   "il radiatore del liquido refrigerante",
+   "la pompa a depressione",
+   "il riscaldamento carburatore"
+  ],
+  "a": 0,
+  "e": "Le alette aumentano la superficie dei cilindri a contatto con l'aria, che i deflettori nel cofano guidano attorno al motore."
+ },
+ {
+  "id": "aircraft-general-knowledge-022",
+  "q": "Subito dopo l'avviamento l'amperometro indica una carica elevata. Cosa significa di solito?",
+  "o": [
+   "c'è un cortocircuito nell'impianto elettrico",
+   "l'alternatore sta ricaricando la batteria",
+   "l'alternatore è guasto e non produce corrente",
+   "la batteria si sta scaricando sui servizi accesi"
+  ],
+  "a": 1,
+  "e": "Il motorino di avviamento consuma molta corrente: subito dopo l'alternatore la reintegra e l'amperometro mostra una carica alta che poi scende."
+ },
+ {
+  "id": "aircraft-general-knowledge-023",
+  "q": "In volo l'alternatore si guasta. Cosa succede?",
+  "o": [
+   "il motore si spegne perché i magneti restano senza corrente",
+   "gli strumenti a depressione smettono di funzionare subito",
+   "la batteria continua a ricaricarsi tramite i magneti",
+   "la batteria regge i servizi per un tempo limitato"
+  ],
+  "a": 3,
+  "e": "Senza alternatore tutta la corrente arriva dalla batteria, che si scarica: si spengono i servizi non indispensabili e si pianifica l'atterraggio."
+ },
+ {
+  "id": "aircraft-general-knowledge-024",
+  "q": "In volo scatta un circuit breaker. Qual è il comportamento corretto?",
+  "o": [
+   "lo si tiene premuto finché il servizio torna a funzionare",
+   "si spegne subito il motore e si plana verso un campo",
+   "lo si riarma una sola volta, dopo qualche istante",
+   "lo si riarma più volte di seguito finché resta inserito"
+  ],
+  "a": 2,
+  "e": "Il breaker protegge il circuito da sovracorrente: se scatta di nuovo c'è un guasto e insistere può causare surriscaldamento o fumo."
+ },
+ {
+  "id": "aircraft-general-knowledge-025",
+  "q": "In un tipico velivolo leggero, quali strumenti sono azionati dall'impianto a depressione?",
+  "o": [
+   "variometro e bussola magnetica di riserva",
+   "orizzonte artificiale e girodirezionale",
+   "coordinatore di virata e contagiri del motore",
+   "anemometro e altimetro con la presa statica"
+  ],
+  "a": 1,
+  "e": "La depressione fa girare i giroscopi di orizzonte e girodirezionale; il coordinatore di virata di solito è elettrico, per avere un sistema di riserva."
+ },
+ {
+  "id": "aircraft-general-knowledge-026",
+  "q": "Tubo di Pitot ostruito, incluso il suo foro di drenaggio, presa statica libera. Cosa fa l'anemometro salendo?",
+  "o": [
+   "indica una velocità che aumenta",
+   "va a zero",
+   "indica una velocità che diminuisce",
+   "resta fisso sul valore corretto"
+  ],
+  "a": 0,
+  "e": "La pressione nel Pitot resta bloccata mentre quella statica cala salendo: la differenza cresce e l'anemometro si comporta come un altimetro."
+ },
+ {
+  "id": "aircraft-general-knowledge-027",
+  "q": "In volo la presa statica si ostruisce. Cosa indica l'altimetro?",
+  "o": [
+   "indica zero",
+   "segue normalmente le variazioni di quota",
+   "indica la quota con un ritardo di qualche secondo",
+   "resta fermo sulla quota a cui è avvenuta l'ostruzione"
+  ],
+  "a": 3,
+  "e": "L'altimetro misura solo la pressione statica: se questa resta intrappolata, la quota indicata non cambia più."
+ },
+ {
+  "id": "aircraft-general-knowledge-028",
+  "q": "In un aereo non pressurizzato si passa alla presa statica alternativa in cabina. Cosa tende a indicare l'altimetro?",
+  "o": [
+   "esattamente la quota reale",
+   "zero",
+   "una quota leggermente superiore a quella reale",
+   "una quota leggermente inferiore a quella reale"
+  ],
+  "a": 2,
+  "e": "Per l'effetto aerodinamico la pressione in cabina è di solito un po' più bassa di quella esterna, e pressione più bassa vuol dire quota indicata più alta."
+ },
+ {
+  "id": "aircraft-general-knowledge-029",
+  "q": "Si vola da una zona di alta pressione verso una di bassa pressione senza aggiornare l'altimetro. Rispetto alla quota indicata, l'aereo si trova:",
+  "o": [
+   "più in alto solo in salita",
+   "più in alto",
+   "più in basso",
+   "alla stessa quota"
+  ],
+  "a": 2,
+  "e": "Mantenendo la stessa quota indicata con pressione che cala, l'aereo scende davvero: \"da alta a bassa, occhio in basso\"."
+ },
+ {
+  "id": "aircraft-general-knowledge-030",
+  "q": "Con temperatura esterna molto più fredda dell'ISA, la quota reale rispetto a quella indicata dall'altimetro è:",
+  "o": [
+   "uguale",
+   "più alta",
+   "più bassa",
+   "più alta solo sotto i 1000 ft"
+  ],
+  "a": 2,
+  "e": "L'aria fredda è più densa e gli strati di pressione si avvicinano: a parità di indicazione l'aereo è più in basso, attenzione al terreno."
+ },
+ {
+  "id": "aircraft-general-knowledge-031",
+  "q": "Sull'anemometro, cosa indica il limite inferiore dell'arco bianco?",
+  "o": [
+   "la velocità di stallo in configurazione di atterraggio (Vs0)",
+   "la velocità di stallo in configurazione pulita (Vs1)",
+   "la velocità massima con flap estesi (Vfe)",
+   "la velocità di manovra (Va)"
+  ],
+  "a": 0,
+  "e": "L'arco bianco è il campo d'impiego dei flap: parte da Vs0, stallo con flap e carrello in atterraggio, e arriva a Vfe."
+ },
+ {
+  "id": "aircraft-general-knowledge-032",
+  "q": "Sull'anemometro, l'arco giallo indica:",
+  "o": [
+   "il campo d'impiego con i flap estesi",
+   "velocità da usare solo in aria calma",
+   "il normale campo d'impiego in qualsiasi aria",
+   "le velocità vicine allo stallo senza flap"
+  ],
+  "a": 1,
+  "e": "L'arco giallo va da Vno a Vne: si può volare lì solo in aria calma, con cautela."
+ },
+ {
+  "id": "aircraft-general-knowledge-033",
+  "q": "Quale proprietà permette all'orizzonte artificiale di mantenere un riferimento fisso nello spazio?",
+  "o": [
+   "la precessione giroscopica",
+   "il magnetismo terrestre",
+   "la rigidità giroscopica",
+   "la forza centrifuga"
+  ],
+  "a": 2,
+  "e": "Un giroscopio che ruota velocemente tende a mantenere il suo asse fisso nello spazio: è la rigidità giroscopica."
+ },
+ {
+  "id": "aircraft-general-knowledge-034",
+  "q": "Perché l'indicatore di direzione (girodirezionale) va riallineato con la bussola magnetica circa ogni 15 minuti?",
+  "o": [
+   "perché segue la declinazione magnetica",
+   "perché si spegne dopo 15 minuti",
+   "perché per precessione e attriti deriva lentamente",
+   "perché è influenzato dalle accelerazioni come la bussola"
+  ],
+  "a": 2,
+  "e": "Il girodirezionale non ha un riferimento magnetico: piccoli errori lo fanno derivare nel tempo, quindi va riallineato alla bussola in volo livellato."
+ },
+ {
+  "id": "aircraft-general-knowledge-035",
+  "q": "In virata a sinistra la pallina del coordinatore di virata è spostata a sinistra, cioè verso l'interno. Come è la virata?",
+  "o": [
+   "derapata: serve più pedale destro",
+   "scivolata d'ala: serve più pedale sinistro",
+   "coordinata: non serve correzione",
+   "scivolata d'ala: serve più pedale destro"
+  ],
+  "a": 1,
+  "e": "Pallina verso l'interno vuol dire scivolata: si 'pesta la pallina', cioè si dà pedale dal lato in cui si trova, qui il sinistro."
+ },
+ {
+  "id": "aircraft-general-knowledge-036",
+  "q": "Una virata a rateo standard (rate 1) completa un giro di 360° in:",
+  "o": [
+   "1 minuto",
+   "2 minuti",
+   "4 minuti",
+   "3 minuti"
+  ],
+  "a": 1,
+  "e": "Il rateo standard è 3° al secondo: 360 / 3 = 120 secondi, cioè 2 minuti."
+ },
+ {
+  "id": "aircraft-general-knowledge-037",
+  "q": "Nell'emisfero nord, accelerando con prua est o ovest, la bussola magnetica indica temporaneamente:",
+  "o": [
+   "una rotazione di 180°",
+   "una virata verso nord",
+   "nessuna variazione",
+   "una virata verso sud"
+  ],
+  "a": 1,
+  "e": "È l'errore di accelerazione: nell'emisfero nord accelerando la bussola segna una virata verso nord, decelerando verso sud."
+ },
+ {
+  "id": "aircraft-general-knowledge-038",
+  "q": "Nell'emisfero nord si vira per mettersi su prua nord usando la bussola magnetica. Quando si deve terminare la virata?",
+  "o": [
+   "prima che la bussola indichi nord",
+   "esattamente quando indica nord",
+   "dopo che la bussola ha superato il nord",
+   "quando la bussola indica sud"
+  ],
+  "a": 0,
+  "e": "Virando verso nord la bussola resta indietro: bisogna livellare in anticipo, prima che arrivi a nord."
+ },
+ {
+  "id": "aircraft-general-knowledge-039",
+  "q": "Perché le pale di un'elica sono svergolate (angolo di calettamento che diminuisce verso l'estremità)?",
+  "o": [
+   "per avere un angolo d'attacco simile lungo tutta la pala",
+   "per far girare l'elica sempre allo stesso numero di giri",
+   "per ridurre il peso dell'elica alle estremità",
+   "per evitare la formazione di ghiaccio sulle pale"
+  ],
+  "a": 0,
+  "e": "Le sezioni esterne girano molto più veloci di quelle vicino al mozzo: con un calettamento minore lavorano tutte a un angolo d'attacco simile."
+ },
+ {
+  "id": "aircraft-general-knowledge-040",
+  "q": "Con un'elica a giri costanti, per aumentare la potenza la sequenza corretta è:",
+  "o": [
+   "prima la manetta (pressione di aspirazione), poi i giri",
+   "solo la manetta, lasciando la leva dell'elica dov'è",
+   "prima i giri (leva elica), poi la manetta",
+   "ridurre i giri e intanto aumentare la pressione di aspirazione"
+  ],
+  "a": 2,
+  "e": "Si aumentano prima i giri per non avere alta pressione di aspirazione a giri bassi, che sforzerebbe il motore; per ridurre si fa il contrario."
+ },
+ {
+  "id": "aircraft-general-knowledge-041",
+  "q": "Con un'elica a giri costanti, quale strumento indica la potenza erogata insieme al contagiri?",
+  "o": [
+   "il manometro della pressione di aspirazione",
+   "il termometro dell'olio e della testa cilindri",
+   "l'amperometro dell'impianto elettrico",
+   "il manometro dell'impianto a depressione"
+  ],
+  "a": 0,
+  "e": "Con l'elica a giri costanti i giri restano fissi: la potenza si regola e si legge con la pressione di aspirazione."
+ },
+ {
+  "id": "aircraft-general-knowledge-042",
+  "q": "Perché un velivolo con ruotino di coda tende al ground loop?",
+  "o": [
+   "perché il baricentro è dietro le ruote principali",
+   "perché il ruotino di coda non è mai sterzabile con i pedali",
+   "perché il baricentro è davanti alle ruote principali",
+   "perché la pressione dei pneumatici è sempre più bassa"
+  ],
+  "a": 0,
+  "e": "Con il baricentro dietro le ruote principali, ogni piccolo scarto di direzione tende ad amplificarsi invece di correggersi da solo."
+ },
+ {
+  "id": "aircraft-general-knowledge-043",
+  "q": "Per tenere l'equilibratore deflesso verso l'alto (a cabrare), l'aletta di trim si sposta:",
+  "o": [
+   "verso il basso",
+   "resta in linea con l'equilibratore",
+   "verso l'alto o il basso a seconda della velocità",
+   "verso l'alto"
+  ],
+  "a": 0,
+  "e": "L'aletta di trim si muove in senso opposto alla superficie di comando: deflettendosi in basso spinge il bordo d'uscita dell'equilibratore in alto."
+ },
+ {
+  "id": "aircraft-general-knowledge-044",
+  "q": "Qual è lo scopo degli alettoni differenziali?",
+  "o": [
+   "aumentare la velocità di rollio",
+   "ridurre la velocità di stallo",
+   "ridurre l'imbardata inversa",
+   "sostituire i flap in atterraggio"
+  ],
+  "a": 2,
+  "e": "L'alettone che sale si muove di più di quello che scende: aumenta la resistenza sull'ala interna e contrasta l'imbardata dalla parte sbagliata."
+ },
+ {
+  "id": "aircraft-general-knowledge-045",
+  "q": "Come assorbe l'urto di atterraggio un ammortizzatore oleopneumatico?",
+  "o": [
+   "con olio e aria o azoto compressi",
+   "con dei cordoni elastici in gomma intrecciata",
+   "con una lama flessibile in acciaio o fibra di vetro",
+   "solo con una grossa molla elicoidale in acciaio"
+  ],
+  "a": 0,
+  "e": "L'aria o l'azoto fanno da molla e l'olio, passando per un foro calibrato, smorza il movimento."
+ }
+]

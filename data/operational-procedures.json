@@ -1,0 +1,482 @@
+[
+  {
+    "id": "operational-procedures-001",
+    "q": "Secondo l'ICAO, rientra nella categoria di turbolenza di scia LIGHT (L) un aereo con massa massima al decollo:",
+    "o": [
+      "Inferiore a 5700 kg",
+      "Inferiore a 2000 kg",
+      "Pari o inferiore a 7000 kg",
+      "Fino a 15.000 kg"
+    ],
+    "a": 2,
+    "e": "L = fino a 7000 kg, M = tra 7000 e 136.000 kg, H = 136.000 kg o più."
+  },
+  {
+    "id": "operational-procedures-002",
+    "q": "Un aereo genera i vortici di scia più intensi quando è:",
+    "o": [
+      "Pesante, lento e in configurazione pulita",
+      "Leggero, veloce e con flap estesi",
+      "Pesante, veloce e con flap estesi",
+      "Leggero, lento e con carrello estratto"
+    ],
+    "a": 0,
+    "e": "Più peso e meno velocità richiedono un angolo d'attacco maggiore, quindi vortici più forti. I flap tendono a disperderli un po'."
+  },
+  {
+    "id": "operational-procedures-003",
+    "q": "Come si muovono in genere i vortici di scia dopo essere stati generati?",
+    "o": [
+      "Salgono sopra la traiettoria dell'aereo",
+      "Restano fermi sul punto in cui si sono formati",
+      "Si dissolvono entro pochi secondi in ogni condizione",
+      "Scendono sotto la traiettoria dell'aereo che li ha generati e vengono spostati dal vento"
+    ],
+    "a": 3,
+    "e": "I vortici scendono lentamente e derivano con il vento. Vicino al suolo si allargano lateralmente."
+  },
+  {
+    "id": "operational-procedures-004",
+    "q": "Atterrando dietro un aereo pesante appena atterrato sulla stessa pista, il pilota deve:",
+    "o": [
+      "Restare sotto il suo sentiero e toccare prima del suo punto di contatto",
+      "Restare sopra il suo sentiero di avvicinamento e toccare oltre il suo punto di contatto",
+      "Toccare esattamente nel suo punto di contatto",
+      "Avvicinarsi più veloce del normale e toccare il prima possibile"
+    ],
+    "a": 1,
+    "e": "I vortici smettono quando il pesante tocca terra. Tenendoti sopra e atterrando oltre quel punto, li eviti."
+  },
+  {
+    "id": "operational-procedures-005",
+    "q": "Decollando dopo un aereo pesante dalla stessa pista, il pilota dovrebbe:",
+    "o": [
+      "Staccare dopo il punto di rotazione dell'altro aereo e restare sotto la sua traiettoria",
+      "Staccare prima del punto di rotazione dell'altro aereo e salire sopra la sua traiettoria",
+      "Decollare immediatamente dietro di lui",
+      "Virare subito sottovento della sua traiettoria"
+    ],
+    "a": 1,
+    "e": "I vortici iniziano alla rotazione del pesante. Se ti stacchi prima e resti sopra la sua traiettoria, non li incontri."
+  },
+  {
+    "id": "operational-procedures-006",
+    "q": "In avvicinamento, una brusca diminuzione della componente di vento contrario provoca inizialmente:",
+    "o": [
+      "Un aumento della IAS e la tendenza a salire sopra il sentiero",
+      "Nessuna variazione della IAS",
+      "Un aumento della IAS e la tendenza a scendere",
+      "Una diminuzione della IAS e la tendenza a scendere sotto il sentiero"
+    ],
+    "a": 3,
+    "e": "Per inerzia l'aereo conserva la velocità rispetto al suolo: perdendo vento contrario perde velocità all'aria e quindi portanza."
+  },
+  {
+    "id": "operational-procedures-007",
+    "q": "In avvicinamento, un improvviso aumento della componente di vento contrario provoca inizialmente:",
+    "o": [
+      "Un aumento della IAS e la tendenza a salire sopra il sentiero",
+      "Una diminuzione della IAS e la tendenza a scendere",
+      "Una diminuzione della IAS e la tendenza a salire",
+      "Nessun effetto sulla traiettoria"
+    ],
+    "a": 0,
+    "e": "Più vento contrario vuol dire, per un attimo, più velocità all'aria e più portanza: l'aereo \"galleggia\" sopra il sentiero."
+  },
+  {
+    "id": "operational-procedures-008",
+    "q": "A quale fenomeno meteorologico è tipicamente associato il microburst?",
+    "o": [
+      "Alla nebbia da irraggiamento",
+      "Agli strati bassi in alta pressione",
+      "Ai cumulonembi e ai temporali",
+      "Ai cirri in quota"
+    ],
+    "a": 2,
+    "e": "Il microburst è una forte corrente discendente che nasce sotto un temporale e si allarga a raggiera vicino al suolo."
+  },
+  {
+    "id": "operational-procedures-009",
+    "q": "In caso di incendio al motore in volo, qual è l'azione fondamentale da fare subito?",
+    "o": [
+      "Aumentare la potenza per spegnere le fiamme con il flusso d'aria",
+      "Aprire il riscaldamento cabina",
+      "Salire per allontanarsi dal suolo",
+      "Interrompere l'afflusso di carburante al motore"
+    ],
+    "a": 3,
+    "e": "Il primo obiettivo è togliere carburante al fuoco: miscela tutta magra, selettore carburante chiuso, come da manuale di volo."
+  },
+  {
+    "id": "operational-procedures-010",
+    "q": "In caso di fumo e odore di bruciato dall'impianto elettrico, la procedura tipica prevede di:",
+    "o": [
+      "Accendere tutti gli apparati per individuare il guasto",
+      "Spegnere il motore",
+      "Spegnere l'interruttore generale (master) e i carichi elettrici",
+      "Chiudere tutte le prese d'aria e mantenere il master acceso"
+    ],
+    "a": 2,
+    "e": "Togliendo corrente si elimina la causa dell'incendio elettrico. Poi si ventila la cabina appena il fuoco è spento."
+  },
+  {
+    "id": "operational-procedures-011",
+    "q": "Dopo una piantata motore in volo, quale deve essere la prima azione?",
+    "o": [
+      "Chiamare subito MAYDAY",
+      "Stabilire la velocità di migliore planata",
+      "Cercare la causa del guasto",
+      "Estendere completamente i flap"
+    ],
+    "a": 1,
+    "e": "Prima di tutto si pilota: assetto e velocità di planata. Poi si sceglie il campo, si cerca la causa e si comunica."
+  },
+  {
+    "id": "operational-procedures-012",
+    "q": "Nella scelta di un campo per un atterraggio forzato in leggera pendenza, è preferibile atterrare:",
+    "o": [
+      "In salita",
+      "In discesa",
+      "Di traverso al pendio",
+      "Con vento in coda per allungare la planata"
+    ],
+    "a": 0,
+    "e": "Atterrando in salita la corsa si accorcia molto, perché la pendenza aiuta a frenare."
+  },
+  {
+    "id": "operational-procedures-013",
+    "q": "Per un ammaraggio con onda lunga (swell) e vento debole, conviene posarsi:",
+    "o": [
+      "Parallelamente alle creste dell'onda",
+      "Perpendicolarmente alle creste, contro l'onda",
+      "Con il vento in coda",
+      "Sul fronte dell'onda in salita"
+    ],
+    "a": 0,
+    "e": "Atterrare contro l'onda è come colpire un muro. Lungo le creste l'impatto è molto più dolce."
+  },
+  {
+    "id": "operational-procedures-014",
+    "q": "Quando va gonfiato il giubbotto salvagente in caso di ammaraggio?",
+    "o": [
+      "Prima dell'impatto con l'acqua",
+      "Dopo essere usciti dall'aereo",
+      "Appena si inizia la discesa",
+      "Quando l'aereo si è fermato, ancora seduti al posto"
+    ],
+    "a": 1,
+    "e": "Gonfiato dentro la cabina ti spingerebbe verso il tetto e ti bloccherebbe l'uscita se l'aereo si allaga."
+  },
+  {
+    "id": "operational-procedures-015",
+    "q": "Prima di un ammaraggio è opportuno:",
+    "o": [
+      "Chiudere a chiave le porte per non far entrare acqua",
+      "Slacciare le cinture per uscire prima",
+      "Sbloccare le porte, per evitare che si incastrino dopo l'impatto",
+      "Estrarre il carrello"
+    ],
+    "a": 2,
+    "e": "La deformazione della fusoliera può bloccare le porte: conviene sbloccarle prima e tenere le cinture ben allacciate."
+  },
+  {
+    "id": "operational-procedures-016",
+    "q": "Per un volo VFR diurno con aeroplano (Part-NCO), la riserva minima di carburante oltre a quella per arrivare a destinazione è:",
+    "o": [
+      "10 minuti",
+      "45 minuti",
+      "60 minuti",
+      "30 minuti alla normale quota di crociera"
+    ],
+    "a": 3,
+    "e": "Di giorno servono almeno 30 minuti in più. Di notte la riserva sale a 45 minuti."
+  },
+  {
+    "id": "operational-procedures-017",
+    "q": "Per un volo VFR notturno con aeroplano (Part-NCO), la riserva minima di carburante oltre a quella per arrivare a destinazione è:",
+    "o": [
+      "30 minuti",
+      "45 minuti",
+      "20 minuti",
+      "90 minuti"
+    ],
+    "a": 1,
+    "e": "Di notte la riserva finale minima è di 45 minuti alla normale quota di crociera."
+  },
+  {
+    "id": "operational-procedures-018",
+    "q": "Un aereo consuma 30 litri/ora. Il volo VFR diurno dura 1 ora e 30 minuti. Senza contare rullaggio e imprevisti, quanto carburante serve almeno, compresa la riserva minima?",
+    "o": [
+      "60 litri",
+      "45 litri",
+      "75 litri",
+      "50 litri"
+    ],
+    "a": 0,
+    "e": "Servono 1,5 h di volo più 0,5 h di riserva, cioè 2 h × 30 L/h = 60 litri."
+  },
+  {
+    "id": "operational-procedures-019",
+    "q": "Un incendio di carburante liquido rientra nella classe di fuoco:",
+    "o": [
+      "A",
+      "C",
+      "D",
+      "B"
+    ],
+    "a": 3,
+    "e": "Classe A: solidi. Classe B: liquidi infiammabili. Classe C: gas. Classe D: metalli."
+  },
+  {
+    "id": "operational-procedures-020",
+    "q": "Un incendio di carta, tessuti o legno rientra nella classe di fuoco:",
+    "o": [
+      "B",
+      "C",
+      "A",
+      "D"
+    ],
+    "a": 2,
+    "e": "La classe A comprende i materiali solidi che formano brace, come carta, stoffa e legno."
+  },
+  {
+    "id": "operational-procedures-021",
+    "q": "Quale agente estinguente NON va usato su un incendio di carburante?",
+    "o": [
+      "La polvere chimica",
+      "L'anidride carbonica",
+      "L'acqua",
+      "L'Halon o un suo sostituto"
+    ],
+    "a": 2,
+    "e": "Il carburante galleggia sull'acqua: il getto lo spargerebbe allargando l'incendio."
+  },
+  {
+    "id": "operational-procedures-022",
+    "q": "Quando è più probabile la formazione di ghiaccio nel carburatore?",
+    "o": [
+      "Solo con temperature esterne sotto -20 °C",
+      "Solo in volo dentro le nubi a piena potenza",
+      "Con aria molto secca e calda",
+      "Con alta umidità, temperature esterne moderate e potenza ridotta"
+    ],
+    "a": 3,
+    "e": "L'espansione e l'evaporazione nel carburatore raffreddano molto l'aria: anche a +20 °C, con aria umida, si può formare ghiaccio, soprattutto a bassi giri."
+  },
+  {
+    "id": "operational-procedures-023",
+    "q": "Con un motore a elica a passo fisso, si inserisce il riscaldamento carburatore e c'è ghiaccio. Cosa succede tipicamente ai giri?",
+    "o": [
+      "Calano subito e poi risalgono man mano che il ghiaccio si scioglie",
+      "Salgono subito e restano alti",
+      "Calano e restano bassi",
+      "Non cambiano"
+    ],
+    "a": 0,
+    "e": "L'aria calda è meno densa, quindi i giri calano. Quando il ghiaccio si scioglie la potenza risale."
+  },
+  {
+    "id": "operational-procedures-024",
+    "q": "Prima del decollo si trova brina sulle superfici alari. Cosa bisogna fare?",
+    "o": [
+      "Decollare: la brina vola via durante la corsa",
+      "Rimuoverla completamente prima del volo",
+      "Aumentare la velocità di rotazione di 5 kt",
+      "Usare i flap per compensare"
+    ],
+    "a": 1,
+    "e": "Anche un sottile strato di brina altera il profilo, riduce la portanza e aumenta la velocità di stallo."
+  },
+  {
+    "id": "operational-procedures-025",
+    "q": "Con la pista coperta di erba bagnata o di neve, la distanza di decollo:",
+    "o": [
+      "Diminuisce",
+      "Resta invariata",
+      "Aumenta",
+      "Diminuisce solo con vento contrario"
+    ],
+    "a": 2,
+    "e": "La resistenza al rotolamento è maggiore, quindi l'aereo accelera più lentamente e serve più pista."
+  },
+  {
+    "id": "operational-procedures-026",
+    "q": "Con la formula approssimata V = 9 × √p (V in nodi, p pressione del pneumatico in psi), a quale velocità può iniziare l'aquaplaning con pneumatici a 25 psi?",
+    "o": [
+      "Circa 45 kt",
+      "Circa 25 kt",
+      "Circa 90 kt",
+      "Circa 225 kt"
+    ],
+    "a": 0,
+    "e": "La radice di 25 è 5, e 9 × 5 = 45 kt."
+  },
+  {
+    "id": "operational-procedures-027",
+    "q": "Quando è maggiore il rischio di impatto con volatili?",
+    "o": [
+      "In crociera sopra i 10.000 ft",
+      "Di notte sopra il mare aperto",
+      "In volo sopra le nubi",
+      "A bassa quota, in decollo e in atterraggio, vicino agli aeroporti"
+    ],
+    "a": 3,
+    "e": "La maggior parte degli impatti con uccelli avviene sotto i 3000 ft, cioè nelle fasi vicino al suolo."
+  },
+  {
+    "id": "operational-procedures-028",
+    "q": "Come conviene avvicinarsi a una cresta montuosa da attraversare?",
+    "o": [
+      "Perpendicolarmente, alla minima quota possibile",
+      "Con un angolo di circa 45°, così da poter virare e allontanarsi facilmente",
+      "Parallelamente alla cresta, sul lato sottovento",
+      "In discesa, per guadagnare velocità"
+    ],
+    "a": 1,
+    "e": "Con un angolo di 45° basta una breve virata per allontanarsi se ci sono discendenze o se la quota non basta."
+  },
+  {
+    "id": "operational-procedures-029",
+    "q": "Volando sul lato sottovento di una cresta montuosa con vento forte, ci si deve aspettare:",
+    "o": [
+      "Correnti ascendenti regolari",
+      "Correnti discendenti e turbolenza",
+      "Aria sempre calma",
+      "Un aumento della visibilità"
+    ],
+    "a": 1,
+    "e": "Sottovento l'aria scende lungo il pendio e crea turbolenza e a volte rotori: c'è il rischio di non riuscire a mantenere la quota."
+  },
+  {
+    "id": "operational-procedures-030",
+    "q": "Volando in una valle stretta, il pilota dovrebbe:",
+    "o": [
+      "Volare esattamente al centro della valle",
+      "Volare più basso possibile per evitare il vento",
+      "Salire sempre lungo il fondovalle verso la testata",
+      "Tenersi su un lato della valle, lasciando spazio per una virata di 180°"
+    ],
+    "a": 3,
+    "e": "Stando su un lato hai a disposizione tutta la larghezza della valle per invertire la rotta se serve."
+  },
+  {
+    "id": "operational-procedures-031",
+    "q": "Su quale frequenza un ELT moderno trasmette il segnale captato dai satelliti?",
+    "o": [
+      "406 MHz",
+      "121,5 MHz",
+      "243 MHz",
+      "118,0 MHz"
+    ],
+    "a": 0,
+    "e": "I satelliti ricevono il segnale a 406 MHz. La 121,5 MHz serve per la ricerca da vicino (homing)."
+  },
+  {
+    "id": "operational-procedures-032",
+    "q": "Come si attiva normalmente un ELT automatico?",
+    "o": [
+      "Quando il motore si spegne",
+      "Quando si imposta 7700 sul transponder",
+      "Con un sensore di accelerazione, in caso di impatto",
+      "Quando la radio smette di ricevere"
+    ],
+    "a": 2,
+    "e": "L'ELT automatico ha un sensore che rileva la decelerazione di un urto e lo attiva da solo. Si può anche attivare a mano."
+  },
+  {
+    "id": "operational-procedures-033",
+    "q": "Chi è responsabile del briefing ai passeggeri prima del volo?",
+    "o": [
+      "Il gestore dell'aeroporto",
+      "L'ente ATS",
+      "Il passeggero seduto più vicino all'uscita",
+      "Il pilota in comando"
+    ],
+    "a": 3,
+    "e": "È il pilota in comando che deve spiegare cinture, uscite, equipaggiamenti di emergenza e comportamento a bordo."
+  },
+  {
+    "id": "operational-procedures-034",
+    "q": "Le procedure di abbattimento del rumore:",
+    "o": [
+      "Hanno sempre priorità su ogni altra considerazione",
+      "Si applicano solo di notte",
+      "Si seguono quando possibile, ma non hanno priorità sulla sicurezza del volo",
+      "Riguardano solo gli aerei a reazione"
+    ],
+    "a": 2,
+    "e": "La sicurezza viene prima di tutto. Le procedure antirumore si seguono solo se non la compromettono."
+  },
+  {
+    "id": "operational-procedures-035",
+    "q": "Quale parte dell'Annesso 6 ICAO riguarda l'aviazione generale internazionale con aeroplani?",
+    "o": [
+      "Parte I",
+      "Parte II",
+      "Parte III",
+      "Parte IV"
+    ],
+    "a": 1,
+    "e": "Parte I: trasporto commerciale con aeroplani. Parte II: aviazione generale con aeroplani. Parte III: elicotteri."
+  },
+  {
+    "id": "operational-procedures-036",
+    "q": "Durante il controllo del carburante prima del volo, dove si raccoglie l'eventuale acqua nel serbatoio?",
+    "o": [
+      "Sul fondo, perché è più pesante del carburante",
+      "In superficie, perché è più leggera del carburante",
+      "Distribuita in modo uniforme",
+      "Solo nelle tubazioni del motore"
+    ],
+    "a": 0,
+    "e": "L'acqua è più densa della benzina avio e si deposita in basso: per questo si spurga dai drenaggi più bassi."
+  },
+  {
+    "id": "operational-procedures-037",
+    "q": "Di che colore è la benzina avio AVGAS 100LL?",
+    "o": [
+      "Blu",
+      "Verde",
+      "Rossa",
+      "Incolore"
+    ],
+    "a": 0,
+    "e": "L'AVGAS 100LL è colorata di blu, così si riconosce a colpo d'occhio durante lo spurgo."
+  },
+  {
+    "id": "operational-procedures-038",
+    "q": "Durante il rifornimento di carburante, perché si collega il cavo di messa a terra all'aereo?",
+    "o": [
+      "Per misurare la quantità di carburante",
+      "Per scaricare l'elettricità statica ed evitare scintille",
+      "Per bloccare l'aereo sul piazzale",
+      "Per alimentare le pompe dell'aereo"
+    ],
+    "a": 1,
+    "e": "Il flusso di carburante genera cariche statiche. Collegando a terra le si scarica senza rischio di scintille."
+  },
+  {
+    "id": "operational-procedures-039",
+    "q": "A parità di altre condizioni, con temperatura elevata e aeroporto in quota, la distanza di decollo:",
+    "o": [
+      "Diminuisce",
+      "Resta invariata",
+      "Aumenta",
+      "Diminuisce solo con pista in erba"
+    ],
+    "a": 2,
+    "e": "Aria calda e in quota è meno densa: il motore rende meno, l'elica tira meno e serve più velocità vera per decollare."
+  },
+  {
+    "id": "operational-procedures-040",
+    "q": "Perché bisogna tenersi lontani da un elicottero in hovering o in volo lento?",
+    "o": [
+      "Perché l'elicottero ha sempre la precedenza in atterraggio",
+      "Perché disturba le comunicazioni radio",
+      "Perché il rumore può danneggiare il motore",
+      "Perché il rotore genera un forte flusso verso il basso e vortici pericolosi per un aereo leggero"
+    ],
+    "a": 3,
+    "e": "Il downwash e i vortici del rotore possono destabilizzare seriamente un aereo leggero, in volo o in rullaggio."
+  }
+]

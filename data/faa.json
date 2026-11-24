@@ -1,0 +1,352 @@
+[
+ {
+  "id": "faa-001",
+  "s": "air-law",
+  "q": "Un segnale luminoso bianco intermittente emesso dalla torre di controllo verso un aeromobile che sta rullando significa:",
+  "o": [
+   "Ritornare al punto di partenza sull'aerodromo.",
+   "Rullare a velocità maggiore.",
+   "Rullare solo sulle vie di rullaggio, senza attraversare le piste.",
+   "Autorizzato al decollo."
+  ],
+  "a": 0,
+  "e": "Secondo i segnali luminosi ICAO/SERA, la luce bianca intermittente diretta a un aeromobile al suolo significa ritornare al punto di partenza sull'aerodromo.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-002",
+  "s": "operational-procedures",
+  "q": "Il briefing ai passeggeri sull'uso delle cinture di sicurezza prima del decollo è responsabilità:",
+  "o": [
+   "di ciascun passeggero.",
+   "del pilota in comando.",
+   "del pilota seduto a destra.",
+   "del gestore dell'aeroporto."
+  ],
+  "a": 1,
+  "e": "È il pilota in comando che deve assicurarsi che i passeggeri siano informati sull'uso delle cinture e sulle dotazioni di sicurezza prima del volo.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-003",
+  "s": "principles-of-flight",
+  "q": "Perché la brina sulle ali è pericolosa per il volo?",
+  "o": [
+   "Modifica la forma aerodinamica del profilo, aumentando la portanza.",
+   "Rallenta il flusso d'aria sul profilo, aumentando l'efficacia dei comandi.",
+   "Disturba il flusso regolare dell'aria sulle ali, riducendo la capacità di generare portanza.",
+   "Aggiunge un po' di peso ma non ha alcun effetto aerodinamico."
+  ],
+  "a": 2,
+  "e": "Anche uno strato sottile di brina rende ruvida la superficie dell'ala: lo strato limite si separa prima, la portanza diminuisce e la velocità di stallo aumenta. Le ali vanno pulite prima del decollo.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-004",
+  "s": "meteorology",
+  "q": "Lo stadio di maturità di un temporale inizia con:",
+  "o": [
+   "la formazione dell'incudine alla sommità.",
+   "correnti discendenti continue.",
+   "la formazione di un cumulo isolato.",
+   "l'inizio delle precipitazioni."
+  ],
+  "a": 3,
+  "e": "Lo stadio di maturità comincia quando la precipitazione inizia a cadere, trascinando con sé le correnti discendenti accanto a quelle ascendenti. Le sole correnti discendenti caratterizzano invece lo stadio di dissipazione.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-005",
+  "s": "principles-of-flight",
+  "q": "Qual è uno degli scopi dei flap?",
+  "o": [
+   "Permettere avvicinamenti più ripidi all'atterraggio senza aumentare la velocità.",
+   "Evitare al pilota di dover mantenere una pressione continua sui comandi.",
+   "Ridurre la superficie alare per variare la portanza.",
+   "Aumentare la velocità massima in crociera."
+  ],
+  "a": 0,
+  "e": "I flap aumentano portanza e resistenza: consentono una pendenza di avvicinamento maggiore a parità di velocità e riducono la velocità di stallo. Ridurre la pressione sui comandi è il compito del trim.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-006",
+  "s": "aircraft-general-knowledge",
+  "q": "Riguardo al ghiaccio al carburatore, i carburatori a vaschetta (a galleggiante), rispetto ai sistemi a iniezione, sono generalmente:",
+  "o": [
+   "ugualmente soggetti alla formazione di ghiaccio.",
+   "più soggetti alla formazione di ghiaccio.",
+   "meno soggetti alla formazione di ghiaccio.",
+   "immuni dal ghiaccio con temperature esterne sopra 0 °C."
+  ],
+  "a": 1,
+  "e": "Nel carburatore l'evaporazione del carburante e la caduta di pressione nel venturi raffreddano l'aria, anche con temperature esterne ben sopra lo zero. I sistemi a iniezione non hanno venturi e sono molto meno esposti.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-007",
+  "s": "aircraft-general-knowledge",
+  "q": "Cosa indica la linea rossa sull'anemometro?",
+  "o": [
+   "La velocità di manovra (VA).",
+   "La velocità per aria turbolenta.",
+   "La velocità da non superare mai (VNE).",
+   "La velocità di stallo in configurazione di atterraggio (VS0)."
+  ],
+  "a": 2,
+  "e": "La linea rossa radiale segna la VNE, la velocità da non superare mai per non rischiare danni strutturali. La VS0 è invece il limite inferiore dell'arco bianco.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-008",
+  "s": "principles-of-flight",
+  "q": "L'angolo di incidenza (angolo d'attacco) è definito come l'angolo tra:",
+  "o": [
+   "l'asse longitudinale dell'aereo e la direzione dell'aria che investe il profilo.",
+   "l'asse di mezzeria dell'aereo e il vento relativo.",
+   "la corda alare e l'asse longitudinale dell'aereo.",
+   "la corda alare e il vento relativo."
+  ],
+  "a": 3,
+  "e": "L'angolo di incidenza è l'angolo tra la corda del profilo e la direzione del flusso indisturbato (vento relativo). L'angolo tra corda e asse longitudinale è invece il calettamento, fisso per costruzione.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-009",
+  "s": "flight-performance-planning",
+  "q": "Un pilota con due passeggeri è atterrato su una pista in ghiaia di 640 m (2 100 ft), orientata est-ovest, con elevazione 1 800 ft. La temperatura è più alta del previsto e, calcolata l'altitudine di densità, la distanza di decollo per superare un ostacolo di 50 ft risulta di 604 m (1 980 ft). L'aereo è 34 kg sotto il peso massimo al decollo. Qual è la scelta migliore?",
+  "o": [
+   "Attendere che la temperatura scenda e ricalcolare le prestazioni di decollo.",
+   "Decollare con vento in prua per guadagnare il margine di salita necessario.",
+   "Provare un decollo senza passeggeri per verificare che la salita sia adeguata.",
+   "Decollare subito con i flap completamente estesi per ridurre la corsa."
+  ],
+  "a": 0,
+  "e": "Il margine è di appena 36 m su una pista in ghiaia, senza alcun fattore di sicurezza. Con aria più fredda l'altitudine di densità scende e le prestazioni migliorano: la scelta prudente è aspettare e ricalcolare.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-010",
+  "s": "aircraft-general-knowledge",
+  "q": "Su un aereo con elica a passo fisso e carburatore a vaschetta, la prima indicazione di ghiaccio al carburatore è molto probabilmente:",
+  "o": [
+   "un calo della temperatura dell'olio e delle teste dei cilindri.",
+   "una diminuzione dei giri (RPM).",
+   "un funzionamento irregolare del motore.",
+   "un aumento della pressione dell'olio."
+  ],
+  "a": 1,
+  "e": "Con l'elica a passo fisso il ghiaccio riduce il flusso di miscela e quindi la potenza, che si nota per prima come calo dei giri. Il funzionamento irregolare arriva di solito dopo, quando il ghiaccio è già consistente.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-011",
+  "s": "communications",
+  "q": "Durante un volo VFR di navigazione, non in contatto con un ente ATC, quale frequenza useresti in caso di emergenza?",
+  "o": [
+   "122,5 MHz.",
+   "128,725 MHz.",
+   "121,5 MHz.",
+   "123,45 MHz."
+  ],
+  "a": 2,
+  "e": "121,5 MHz è la frequenza internazionale di emergenza aeronautica, ascoltata dagli enti ATS e da molti aeromobili. 123,45 MHz è usata per le comunicazioni aria-aria.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-012",
+  "s": "principles-of-flight",
+  "q": "Quale affermazione si riferisce al principio di Bernoulli?",
+  "o": [
+   "A ogni azione corrisponde una reazione uguale e contraria.",
+   "Si genera un'ulteriore forza verso l'alto perché il ventre del profilo devia l'aria verso il basso.",
+   "A volume costante, la pressione di un gas è proporzionale alla sua temperatura.",
+   "L'aria che scorre più velocemente sulla superficie superiore curva del profilo crea una pressione minore sul dorso."
+  ],
+  "a": 3,
+  "e": "Bernoulli afferma che, in un flusso, dove la velocità aumenta la pressione statica diminuisce. La reazione uguale e contraria è invece la terza legge di Newton.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-013",
+  "s": "navigation",
+  "q": "La deviazione della bussola magnetica è causata da:",
+  "o": [
+   "metalli e impianti elettrici presenti a bordo dell'aereo.",
+   "l'errore di virata verso nord.",
+   "la differenza di posizione tra nord vero e nord magnetico.",
+   "le accelerazioni dell'aereo in volo livellato."
+  ],
+  "a": 0,
+  "e": "La deviazione nasce dai campi magnetici di bordo (parti metalliche, impianti elettrici) e si riporta sulla tabella di deviazione. La differenza tra nord vero e magnetico è la declinazione magnetica.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-014",
+  "s": "operational-procedures",
+  "q": "Durante un atterraggio di emergenza con un monomotore è importante mantenere una velocità di planata costante perché le variazioni di velocità:",
+  "o": [
+   "aumentano il rischio di raffreddamento brusco (shock cooling) del motore.",
+   "rendono vano ogni tentativo di valutare correttamente la distanza di planata e il punto di atterraggio.",
+   "assicurano che venga mantenuto il giusto angolo di discesa fino alla richiamata.",
+   "riducono l'efficacia dei flap."
+  ],
+  "a": 1,
+  "e": "Solo a velocità costante (di solito quella di massima efficienza) la traiettoria di planata è prevedibile. Se la velocità cambia di continuo, cambia anche la pendenza e non si riesce più a stimare dove si toccherà.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-015",
+  "s": "navigation",
+  "q": "Quanta distanza percorre un aereo in 7,5 minuti con una velocità al suolo di 114 nodi?",
+  "o": [
+   "15,00 NM.",
+   "14,50 NM.",
+   "14,25 NM.",
+   "15,20 NM."
+  ],
+  "a": 2,
+  "e": "Distanza = velocità al suolo × tempo: 114 NM/h × 7,5/60 h = 14,25 NM.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-016",
+  "s": "air-law",
+  "q": "Durante i normali cambi di codice del transponder, quale codice bisogna evitare di selezionare anche solo per un attimo?",
+  "o": [
+   "7200",
+   "7000",
+   "2000",
+   "7500"
+  ],
+  "a": 3,
+  "e": "7500 indica un'interferenza illecita (dirottamento) e può far scattare subito una procedura di allarme. Per lo stesso motivo si evitano anche 7600 e 7700 se non c'è un reale guasto radio o un'emergenza.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-017",
+  "s": "human-performance",
+  "q": "Un pilota che avverte gli effetti dell'iperventilazione può riportare l'anidride carbonica nel corpo a livelli normali:",
+  "o": [
+   "rallentando il ritmo del respiro, respirando in un sacchetto di carta o parlando ad alta voce.",
+   "respirando spontaneamente e profondamente o riprendendo il controllo mentale della situazione.",
+   "aumentando la frequenza respiratoria per migliorare la ventilazione polmonare.",
+   "bevendo acqua zuccherata."
+  ],
+  "a": 0,
+  "e": "L'iperventilazione elimina troppa CO2. Rallentare il respiro, respirare nel sacchetto o parlare ad alta voce riduce la ventilazione e fa risalire la CO2.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-018",
+  "s": "navigation",
+  "q": "Se in volo si perde la funzione RAIM (Receiver Autonomous Integrity Monitoring) del GPS:",
+  "o": [
+   "il pilota può comunque usare la quota ricavata dal GPS come riferimento verticale.",
+   "il pilota non ha garanzia sull'accuratezza della posizione GPS.",
+   "la posizione GPS resta affidabile se sono disponibili almeno 3 satelliti.",
+   "il ricevitore passa automaticamente alla navigazione VOR."
+  ],
+  "a": 1,
+  "e": "Il RAIM verifica l'integrità del segnale confrontando satelliti in più. Senza RAIM il ricevitore non può segnalare un satellite errato, quindi la posizione può essere sbagliata senza alcun avviso.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-019",
+  "s": "air-law",
+  "q": "Un tuo cugino vuole volare con te. Per portarlo come passeggero devi aver effettuato almeno tre decolli, avvicinamenti e atterraggi su un aereo dello stesso tipo o classe nei precedenti:",
+  "o": [
+   "60 giorni.",
+   "30 giorni.",
+   "90 giorni.",
+   "120 giorni."
+  ],
+  "a": 2,
+  "e": "Il requisito di esperienza recente (FCL.060 nelle regole EASA) prevede almeno 3 decolli, avvicinamenti e atterraggi negli ultimi 90 giorni per trasportare passeggeri.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-020",
+  "s": "principles-of-flight",
+  "q": "In quale condizione di volo gli effetti della coppia motrice sono più marcati su un monomotore a elica?",
+  "o": [
+   "Bassa velocità, bassa potenza, basso angolo d'attacco.",
+   "Alta velocità, alta potenza, alto angolo d'attacco.",
+   "Alta velocità, bassa potenza, basso angolo d'attacco.",
+   "Bassa velocità, alta potenza, alto angolo d'attacco."
+  ],
+  "a": 3,
+  "e": "Ad alta potenza la coppia, il flusso elicoidale e il fattore P sono massimi, mentre a bassa velocità i comandi sono meno efficaci nel contrastarli. È il caso tipico del decollo e della salita iniziale.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-021",
+  "s": "meteorology",
+  "q": "Il vento a 5 000 ft dal suolo è da sud-ovest, mentre al suolo è da sud. Questa differenza di direzione è dovuta principalmente:",
+  "o": [
+   "all'attrito tra il vento e la superficie terrestre.",
+   "al gradiente di pressione più forte in quota.",
+   "alla forza di Coriolis più forte al suolo.",
+   "alla maggiore densità dell'aria in quota."
+  ],
+  "a": 0,
+  "e": "Vicino al suolo l'attrito rallenta il vento, quindi la forza di Coriolis diminuisce e il vento devia verso la bassa pressione: nell'emisfero nord ruota in senso antiorario (da SW a S) scendendo verso il suolo.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-022",
+  "s": "human-performance",
+  "q": "Durante la scansione visiva diurna per evitare collisioni, i movimenti degli occhi dovrebbero:",
+  "o": [
+   "essere di 30°, osservando ogni settore per almeno 3 secondi.",
+   "non superare circa 10° ciascuno, osservando ogni settore per almeno 1 secondo.",
+   "sfruttare la visione periferica, scansionando piccoli settori e guardando fuori asse.",
+   "seguire un movimento continuo senza mai fermare lo sguardo."
+  ],
+  "a": 1,
+  "e": "L'occhio mette a fuoco e rileva un oggetto solo quando si ferma: per questo si scansiona a settori di circa 10°, fermandosi su ciascuno. La visione fuori asse è la tecnica da usare di notte.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-023",
+  "s": "meteorology",
+  "q": "In presenza di un'inversione termica ci si aspetta:",
+  "o": [
+   "nubi a forte sviluppo verticale sopra l'inversione.",
+   "buona visibilità negli strati bassi e scarsa visibilità sopra l'inversione.",
+   "un aumento della temperatura all'aumentare della quota.",
+   "una diminuzione della temperatura di circa 2 °C ogni 1 000 ft."
+  ],
+  "a": 2,
+  "e": "Per definizione, nell'inversione la temperatura cresce con la quota invece di diminuire. Lo strato è molto stabile e sotto di esso si accumulano foschia e inquinanti, peggiorando la visibilità in basso.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-024",
+  "s": "meteorology",
+  "q": "Quando aria calda, umida e stabile risale lungo un pendio:",
+  "o": [
+   "si sviluppano rovesci e temporali.",
+   "si genera turbolenza convettiva.",
+   "le nubi si dissolvono per riscaldamento adiabatico.",
+   "si formano nubi di tipo stratiforme."
+  ],
+  "a": 3,
+  "e": "L'aria stabile sollevata per orografia si raffredda fino alla saturazione ma non tende a salire da sola, quindi forma nubi stratiformi e nebbia di pendio. Il riscaldamento adiabatico avviene invece in discesa.",
+  "src": "FAA PAR sample"
+ },
+ {
+  "id": "faa-025",
+  "s": "communications",
+  "q": "Secondo la fraseologia standard in inglese, come si comunica all'ATC un'altitudine di 5 500 ft?",
+  "o": [
+   "FIVE THOUSAND FIVE HUNDRED",
+   "FIVE POINT FIVE",
+   "FIFTY-FIVE HUNDRED FEET MSL",
+   "FIVE FIVE ZERO ZERO"
+  ],
+  "a": 0,
+  "e": "Nella fraseologia ICAO le migliaia e le centinaia intere si pronunciano come \"thousand\" e \"hundred\": 5 500 ft si dice \"five thousand five hundred\" (feet).",
+  "src": "FAA PAR sample"
+ }
+]

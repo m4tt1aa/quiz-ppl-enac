@@ -1,0 +1,422 @@
+[
+  {
+    "id": "communications-001",
+    "q": "Nell'alfabeto fonetico ICAO, come si pronuncia la lettera \"Q\"?",
+    "o": [
+      "Queen",
+      "Quito",
+      "Quebec",
+      "Quintal"
+    ],
+    "a": 2,
+    "e": "La lettera Q si dice \"Quebec\". Le altre parole non fanno parte dell'alfabeto ICAO."
+  },
+  {
+    "id": "communications-002",
+    "q": "Come si pronuncia la cifra 9 nella fraseologia radiotelefonica in inglese?",
+    "o": [
+      "NINER",
+      "NINE",
+      "NOVE",
+      "NAIN"
+    ],
+    "a": 0,
+    "e": "Si dice \"NINER\" per non confonderla con altre parole simili, come il tedesco \"nein\"."
+  },
+  {
+    "id": "communications-003",
+    "q": "Quale codice transponder indica un atto di interferenza illecita (dirottamento)?",
+    "o": [
+      "7600",
+      "7700",
+      "7000",
+      "7500"
+    ],
+    "a": 3,
+    "e": "Il 7500 segnala l'interferenza illecita. 7600 è l'avaria radio, 7700 l'emergenza."
+  },
+  {
+    "id": "communications-004",
+    "q": "Quale codice transponder si imposta in caso di avaria delle comunicazioni radio?",
+    "o": [
+      "7500",
+      "7600",
+      "7700",
+      "2000"
+    ],
+    "a": 1,
+    "e": "Il 7600 dice all'ATC che non puoi comunicare via radio."
+  },
+  {
+    "id": "communications-005",
+    "q": "Quale codice transponder si usa per segnalare una situazione di emergenza generale?",
+    "o": [
+      "7500",
+      "7700",
+      "7600",
+      "7000"
+    ],
+    "a": 1,
+    "e": "Il 7700 è il codice di emergenza generale: fa scattare l'allarme su tutti gli schermi radar vicini."
+  },
+  {
+    "id": "communications-006",
+    "q": "In Europa, quale codice transponder imposta un volo VFR a cui l'ATC non ha assegnato un codice specifico?",
+    "o": [
+      "2000",
+      "1200",
+      "7600",
+      "7000"
+    ],
+    "a": 3,
+    "e": "Secondo le regole SERA il codice VFR standard è 7000. Il 1200 si usa negli Stati Uniti."
+  },
+  {
+    "id": "communications-007",
+    "q": "Qual è la frequenza VHF internazionale di emergenza?",
+    "o": [
+      "121,500 MHz",
+      "118,000 MHz",
+      "123,450 MHz",
+      "122,800 MHz"
+    ],
+    "a": 0,
+    "e": "La 121,5 MHz è la frequenza di emergenza aeronautica, ascoltata da molti enti ATS e anche dagli ELT."
+  },
+  {
+    "id": "communications-008",
+    "q": "Che cosa significa il termine \"WILCO\"?",
+    "o": [
+      "Ho ricevuto tutta la sua ultima trasmissione",
+      "Sì, è corretto",
+      "Ho ricevuto il suo messaggio, lo capisco e mi conformerò",
+      "Attenda, la richiamerò"
+    ],
+    "a": 2,
+    "e": "WILCO viene da \"will comply\": hai capito e farai quello che ti è stato chiesto."
+  },
+  {
+    "id": "communications-009",
+    "q": "Che cosa significa il termine \"ROGER\"?",
+    "o": [
+      "Eseguirò quanto richiesto",
+      "Sì, è affermativo",
+      "Ripeta, prego",
+      "Ho ricevuto tutta la sua ultima trasmissione"
+    ],
+    "a": 3,
+    "e": "ROGER conferma solo la ricezione. Non vale come readback né come impegno a eseguire."
+  },
+  {
+    "id": "communications-010",
+    "q": "Qual è la parola standard per rispondere \"sì\" in radiotelefonia?",
+    "o": [
+      "YES",
+      "POSITIVE",
+      "AFFIRM",
+      "OKAY"
+    ],
+    "a": 2,
+    "e": "In fraseologia ICAO il \"sì\" si dice AFFIRM. YES e OKAY non sono termini standard."
+  },
+  {
+    "id": "communications-011",
+    "q": "Che cosa significa \"STANDBY\"?",
+    "o": [
+      "Interrompa subito tutte le trasmissioni",
+      "Attendere, la richiamerò",
+      "Ripeta l'ultima trasmissione",
+      "Cambi frequenza"
+    ],
+    "a": 1,
+    "e": "STANDBY chiede di aspettare: sarà la stazione a richiamarti."
+  },
+  {
+    "id": "communications-012",
+    "q": "Che cosa significa \"SAY AGAIN\"?",
+    "o": [
+      "Ripeta tutta o la parte indicata della sua ultima trasmissione",
+      "Parli più lentamente",
+      "Confermi di aver ricevuto",
+      "Cambi frequenza e ripeta la chiamata"
+    ],
+    "a": 0,
+    "e": "SAY AGAIN chiede di ripetere tutto o solo la parte specificata del messaggio precedente."
+  },
+  {
+    "id": "communications-013",
+    "q": "Che cosa significa \"CORRECTION\" in una trasmissione?",
+    "o": [
+      "È stato commesso un errore; la versione corretta è…",
+      "Il suo readback è esatto",
+      "Correggere la prua verso destra",
+      "Annullare l'autorizzazione ricevuta"
+    ],
+    "a": 0,
+    "e": "CORRECTION si usa quando sbagli qualcosa mentre parli: subito dopo dici la versione giusta."
+  },
+  {
+    "id": "communications-014",
+    "q": "Come inizia un messaggio di soccorso (distress)?",
+    "o": [
+      "PAN PAN ripetuto tre volte",
+      "MAYDAY ripetuto tre volte",
+      "MAYDAY detto una sola volta",
+      "SECURITÉ ripetuto tre volte"
+    ],
+    "a": 1,
+    "e": "Il soccorso, cioè un pericolo grave e imminente, si apre con MAYDAY MAYDAY MAYDAY."
+  },
+  {
+    "id": "communications-015",
+    "q": "Come inizia un messaggio di urgenza?",
+    "o": [
+      "MAYDAY ripetuto tre volte",
+      "URGENT ripetuto due volte",
+      "PAN PAN ripetuto tre volte",
+      "PAN PAN detto una sola volta"
+    ],
+    "a": 2,
+    "e": "L'urgenza, cioè un problema serio ma senza pericolo imminente, si apre con PAN PAN detto tre volte."
+  },
+  {
+    "id": "communications-016",
+    "q": "Quale tipo di messaggio ha la priorità più alta sulla frequenza?",
+    "o": [
+      "Messaggio di urgenza",
+      "Messaggio relativo alla sicurezza del volo",
+      "Messaggio meteorologico",
+      "Messaggio di soccorso"
+    ],
+    "a": 3,
+    "e": "L'ordine è: prima il soccorso (MAYDAY), poi l'urgenza (PAN PAN), poi tutto il resto."
+  },
+  {
+    "id": "communications-017",
+    "q": "Con il QNH impostato sull'altimetro, cosa indica lo strumento con l'aereo fermo sul piazzale?",
+    "o": [
+      "Zero",
+      "L'elevazione dell'aeroporto",
+      "Il livello di volo",
+      "L'altezza sopra la pista"
+    ],
+    "a": 1,
+    "e": "Il QNH riporta la pressione al livello del mare, quindi a terra l'altimetro mostra l'altitudine del campo."
+  },
+  {
+    "id": "communications-018",
+    "q": "Con il QFE impostato sull'altimetro, cosa indica lo strumento con l'aereo a terra sull'aeroporto?",
+    "o": [
+      "Circa zero",
+      "L'elevazione dell'aeroporto",
+      "L'altitudine di pressione",
+      "L'altitudine di densità"
+    ],
+    "a": 0,
+    "e": "Il QFE è la pressione al livello dell'aeroporto: a terra l'altimetro segna zero e in volo indica l'altezza sopra il campo."
+  },
+  {
+    "id": "communications-019",
+    "q": "Che cos'è il QDM?",
+    "o": [
+      "Il rilevamento magnetico dell'aereo dalla stazione",
+      "Il rilevamento vero dell'aereo dalla stazione",
+      "La pressione al livello medio del mare",
+      "La rotta magnetica da seguire per raggiungere la stazione, senza vento"
+    ],
+    "a": 3,
+    "e": "QDM è la rotta magnetica verso la stazione. Il rilevamento magnetico dalla stazione è invece il QDR."
+  },
+  {
+    "id": "communications-020",
+    "q": "Un aereo riceve un QDM 090. Qual è il suo QDR?",
+    "o": [
+      "090",
+      "180",
+      "270",
+      "360"
+    ],
+    "a": 2,
+    "e": "QDR e QDM differiscono di 180°: 090 + 180 = 270."
+  },
+  {
+    "id": "communications-021",
+    "q": "Nella scala di leggibilità, cosa significa \"leggibilità 1\"?",
+    "o": [
+      "Perfettamente leggibile",
+      "Leggibile a tratti",
+      "Illeggibile",
+      "Leggibile con difficoltà"
+    ],
+    "a": 2,
+    "e": "La scala va da 1 (illeggibile) a 5 (perfettamente leggibile)."
+  },
+  {
+    "id": "communications-022",
+    "q": "Come si trasmette correttamente l'altitudine di 2500 ft in fraseologia inglese?",
+    "o": [
+      "TWENTY-FIVE HUNDRED",
+      "TWO FIVE ZERO ZERO",
+      "TWO POINT FIVE THOUSAND",
+      "TWO THOUSAND FIVE HUNDRED"
+    ],
+    "a": 3,
+    "e": "Le centinaia e le migliaia tonde si dicono con la cifra seguita da HUNDRED o THOUSAND."
+  },
+  {
+    "id": "communications-023",
+    "q": "Come si trasmette la frequenza 118,100 MHz (canalizzazione a 25 kHz)?",
+    "o": [
+      "ONE ONE EIGHT DECIMAL ONE",
+      "ONE EIGHTEEN DECIMAL ONE",
+      "ONE HUNDRED EIGHTEEN POINT ONE",
+      "ONE ONE EIGHT ONE"
+    ],
+    "a": 0,
+    "e": "Le cifre si dicono una per una con DECIMAL. Se le ultime due cifre sono zero, si possono omettere."
+  },
+  {
+    "id": "communications-024",
+    "q": "Il nominativo I-ABCD può essere abbreviato in radio come:",
+    "o": [
+      "ALFA BRAVO CHARLIE DELTA",
+      "INDIA CHARLIE DELTA",
+      "INDIA ALFA BRAVO",
+      "CHARLIE DELTA"
+    ],
+    "a": 1,
+    "e": "Nella forma abbreviata restano il primo carattere e almeno gli ultimi due: I-CD."
+  },
+  {
+    "id": "communications-025",
+    "q": "Quando può il pilota usare il nominativo abbreviato?",
+    "o": [
+      "Sempre, fin dalla prima chiamata",
+      "Dopo il primo contatto, senza altre condizioni",
+      "Solo dopo che l'ente ATS lo ha usato per primo",
+      "Solo in caso di frequenza molto congestionata"
+    ],
+    "a": 2,
+    "e": "È l'ATC a decidere quando abbreviare. Il pilota si adegua solo dopo averlo sentito fare."
+  },
+  {
+    "id": "communications-026",
+    "q": "Quale di queste informazioni ricevute dall'ATC va sempre ripetuta (readback)?",
+    "o": [
+      "L'impostazione altimetrica (QNH)",
+      "Il vento al suolo",
+      "Le informazioni sul traffico",
+      "La temperatura dell'aeroporto"
+    ],
+    "a": 0,
+    "e": "Le regolazioni altimetriche rientrano nei readback obbligatori, insieme a codici SSR, piste in uso, autorizzazioni, livelli, prue e velocità."
+  },
+  {
+    "id": "communications-027",
+    "q": "Quale di queste istruzioni va sempre ripetuta (readback)?",
+    "o": [
+      "La visibilità al suolo",
+      "Il punto di rugiada",
+      "La copertura nuvolosa",
+      "Il codice transponder assegnato"
+    ],
+    "a": 3,
+    "e": "I codici SSR vanno sempre ripetuti, perché un errore porterebbe a un'identificazione sbagliata sul radar."
+  },
+  {
+    "id": "communications-028",
+    "q": "Come è identificato ogni nuovo bollettino ATIS?",
+    "o": [
+      "Da un numero progressivo",
+      "Da una lettera dell'alfabeto fonetico",
+      "Dal nome del controllore di turno",
+      "Dalla frequenza di trasmissione"
+    ],
+    "a": 1,
+    "e": "Ogni aggiornamento ATIS ha una lettera (Information Alfa, Bravo, …). Al primo contatto si comunica quella ricevuta."
+  },
+  {
+    "id": "communications-029",
+    "q": "Da cosa dipende soprattutto la portata delle comunicazioni in VHF?",
+    "o": [
+      "Dall'ora del giorno, perché di notte le onde si riflettono nella ionosfera",
+      "Dalla quota dell'aereo, perché le onde viaggiano in linea di vista",
+      "Dall'umidità dell'aria",
+      "Dalla latitudine"
+    ],
+    "a": 1,
+    "e": "Le VHF si propagano in linea retta. Più sei alto, più lontano \"vedi\" l'antenna a terra."
+  },
+  {
+    "id": "communications-030",
+    "q": "Con la formula approssimata portata (NM) = 1,23 × √h (h in ft), quale portata VHF teorica ha un aereo a 2500 ft verso una stazione al suolo?",
+    "o": [
+      "Circa 25 NM",
+      "Circa 150 NM",
+      "Circa 31 NM",
+      "Circa 61 NM"
+    ],
+    "a": 3,
+    "e": "La radice di 2500 è 50, e 50 × 1,23 ≈ 61 NM."
+  },
+  {
+    "id": "communications-031",
+    "q": "In caso di avaria radio in condizioni VMC, il pilota VFR deve di norma:",
+    "o": [
+      "Continuare in VMC, atterrare sull'aeroporto adatto più vicino e avvisare l'ente ATS dell'arrivo",
+      "Salire subito alla quota di crociera prevista e proseguire fino a destinazione",
+      "Inserire il codice 7700 e iniziare un circuito di attesa",
+      "Rientrare all'aeroporto di partenza anche se richiede di volare in IMC"
+    ],
+    "a": 0,
+    "e": "Con la radio in avaria resti in VMC, atterri al primo aeroporto adatto e informi l'ATS appena possibile. Il transponder va su 7600."
+  },
+  {
+    "id": "communications-032",
+    "q": "Che cosa indica una luce verde fissa diretta dalla torre a un aereo in volo?",
+    "o": [
+      "Rientri per l'atterraggio",
+      "Dia precedenza e continui a circuitare",
+      "Autorizzato ad atterrare",
+      "Aeroporto non sicuro, non atterri"
+    ],
+    "a": 2,
+    "e": "Il verde fisso in volo vale come autorizzazione all'atterraggio. Il verde lampeggiante significa \"rientri per atterrare\"."
+  },
+  {
+    "id": "communications-033",
+    "q": "Che cosa indica una luce rossa fissa diretta dalla torre a un aereo in volo?",
+    "o": [
+      "Autorizzato ad atterrare",
+      "Aeroporto non sicuro, non atterri",
+      "Rientri per l'atterraggio",
+      "Dia precedenza agli altri aerei e continui a circuitare"
+    ],
+    "a": 3,
+    "e": "Il rosso fisso in volo vuol dire \"dai precedenza e resta in circuito\". Il rosso lampeggiante significa \"non atterrare qui\"."
+  },
+  {
+    "id": "communications-034",
+    "q": "Oltre al codice, quale informazione trasmette un transponder in modo C?",
+    "o": [
+      "La velocità al suolo",
+      "La posizione GPS",
+      "L'altitudine di pressione, riferita a 1013,25 hPa",
+      "L'altitudine riferita al QNH impostato"
+    ],
+    "a": 2,
+    "e": "Il modo C invia l'altitudine di pressione standard, indipendentemente dal QNH che hai sull'altimetro."
+  },
+  {
+    "id": "communications-035",
+    "q": "Se il pilota ritiene che il proprio ricevitore sia in avaria, come deve iniziare i messaggi?",
+    "o": [
+      "Con \"MAYDAY\" ripetuto tre volte",
+      "Con \"TRANSMITTING BLIND\", ripetendo ogni messaggio",
+      "Con \"RADIO CHECK\" su 121,5 MHz",
+      "Senza trasmettere nulla fino all'atterraggio"
+    ],
+    "a": 1,
+    "e": "La trasmissione \"alla cieca\" si fa sulla frequenza in uso, ripetendo il messaggio perché non puoi sapere se è stato ricevuto."
+  }
+]
