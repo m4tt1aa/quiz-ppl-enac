@@ -349,15 +349,15 @@
   },
   {
     "id": "principles-of-flight-030",
-    "q": "Sull'anemometro, l'arco giallo indica:",
+    "q": "Il carico alare di un aereo è:",
     "o": [
-      "Il campo d'uso dei flap",
-      "Il normale campo operativo",
-      "La zona di stallo",
-      "Un campo di velocità da usare solo in aria calma, con cautela"
+      "Il peso dell'aereo diviso per la superficie alare",
+      "La portanza massima che l'ala può generare",
+      "Il peso del carburante contenuto nei serbatoi alari",
+      "Il rapporto tra apertura alare e corda media"
     ],
-    "a": 3,
-    "e": "L'arco giallo va da Vno a Vne: lì ci si vola solo in aria calma, perché una raffica potrebbe danneggiare la struttura."
+    "a": 0,
+    "e": "Si misura in kg/m² (o lb/ft²). A parità di ala, un carico alare più alto significa velocità di stallo più alta e risposta più morbida alle raffiche."
   },
   {
     "id": "principles-of-flight-031",

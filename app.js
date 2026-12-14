@@ -1,6 +1,6 @@
 // Quiz PPL(A) ENAC — vanilla JS, no dependencies.
 const SUBJECTS = [
-  // n = domande all'esame, min = minuti (indicativi, AMC EASA come applicate da Malta)
+  // n = questions in the exam, min = time limit in minutes (indicative: EASA AMC as applied by Malta's TM-CAD)
   { id: 'air-law', name: 'Regolamentazione aeronautica', n: 16, min: 45 },
   { id: 'human-performance', name: 'Prestazioni umane', n: 12, min: 30 },
   { id: 'meteorology', name: 'Meteorologia', n: 12, min: 30 },
